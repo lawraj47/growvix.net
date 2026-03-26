@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/BlogPosting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>WordPress vs Desarrollo Personalizado: ¿Cuál Elegir? | SalvonixTech</title>
+    <meta name="description" content="Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web. Ventajas, desventajas y casos de uso.">
+    <meta name="keywords" content="wordpress, desarrollo personalizado, cms, desarrollo web, comparativa, ventajas wordpress, ventajas desarrollo personalizado">
+    <meta name="author" content="Equipo SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado">
+    <meta property="og:title" content="WordPress vs Desarrollo Personalizado: ¿Cuál Elegir? | SalvonixTech">
+    <meta property="og:description" content="Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web. Ventajas, desventajas y casos de uso.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado">
+    <meta property="twitter:title" content="WordPress vs Desarrollo Personalizado: ¿Cuál Elegir? | SalvonixTech">
+    <meta property="twitter:description" content="Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web. Ventajas, desventajas y casos de uso.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "WordPress vs Desarrollo Personalizado: ¿Cuál Elegir?",
+      "description": "Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web. Ventajas, desventajas y casos de uso.",
+      "datePublished": "2024-02-22",
+      "dateModified": "2024-02-22",
+      "author": {
+        "@type": "Person",
+        "name": "Equipo SalvonixTech"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado"
+      },
+      "url": "https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado",
+      "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "keywords": "wordpress, desarrollo personalizado, cms, desarrollo web, comparativa",
+      "articleSection": "WordPress",
+      "articleBody": "Una de las decisiones más importantes al crear un sitio web es elegir entre WordPress y desarrollo personalizado. WordPress es un CMS popular que permite crear sitios web rápidamente, mientras que el desarrollo personalizado ofrece flexibilidad total pero requiere más tiempo y recursos. En este artículo analizamos las ventajas y desventajas de cada opción para ayudarte a tomar la mejor decisión para tu proyecto."
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado" />
+    <link rel="alternate" hreflang="en" href="https://www.salvonixtech.net/en/blog/wordpress-vs-custom-development" />
+    <link rel="alternate" hreflang="x-default" href="https://www.salvonixtech.net/blog/wordpress-vs-desarrollo-personalizado" />
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+ <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/services" itemprop="url">
+                                <span class="lang-es">Services</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- Blog Article Hero Section -->
+    <section class="blog-article-hero luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-10 mx-auto">
+                 
+                    
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/" class="text-white-50">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/blog" class="text-white-50">Blog</a></li>
+                            <li class="breadcrumb-item active text-accent" aria-current="page">WordPress</li>
+                        </ol>
+                    </nav>
+                    
+                    <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInUp" itemprop="headline">
+                        <span class="lang-es">WordPress vs Desarrollo Personalizado: ¿Cuál Elegir?</span>
+                        <span class="lang-en">WordPress vs Custom Development: Which to Choose?</span>
+                    </h1>
+                    
+                    <div class="d-flex flex-wrap align-items-center text-light mb-4">
+                        <div class="d-flex align-items-center me-4 mb-2">
+                            <i class="bi bi-person-circle me-2"></i>
+                            <span itemprop="author">Equipo SalvonixTech</span>
+                        </div>
+                        <div class="d-flex align-items-center me-4 mb-2">
+                            <i class="bi bi-calendar me-2"></i>
+                            <time datetime="2024-02-22" itemprop="datePublished">
+                                <span class="lang-es">22 Febrero, 2024</span>
+                                <span class="lang-en">February 22, 2024</span>
+                            </time>
+                        </div>
+                        <div class="d-flex align-items-center mb-2">
+                            <i class="bi bi-clock me-2"></i>
+                            <span class="lang-es">10 min de lectura</span>
+                            <span class="lang-en">10 min read</span>
+                        </div>
+                    </div>
+                    
+                    <p class="lead mb-0 animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        <span class="lang-es">Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web.</span>
+                        <span class="lang-en">Detailed analysis of when to use WordPress and when to opt for custom development for your web project.</span>
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Article Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <article class="blog-article-content" itemprop="articleBody">
+                        <!-- Featured Image -->
+                        <div class="blog-featured-image mb-5">
+                            <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                 alt="WordPress vs Desarrollo Personalizado" class="img-fluid rounded shadow" itemprop="image">
+                        </div>
+                        
+                        <!-- Introduction -->
+                        <div class="mb-5">
+                            <p class="fs-5">
+                                <span class="lang-es">
+                                    Una de las decisiones más importantes al crear un sitio web es elegir entre WordPress y desarrollo personalizado. 
+                                    WordPress es un CMS (Sistema de Gestión de Contenidos) popular que permite crear sitios web rápidamente, 
+                                    mientras que el desarrollo personalizado ofrece flexibilidad total pero requiere más tiempo y recursos. 
+                                    En este artículo analizamos las ventajas y desventajas de cada opción para ayudarte a tomar la mejor decisión para tu proyecto.
+                                </span>
+                                <span class="lang-en">
+                                    One of the most important decisions when creating a website is choosing between WordPress and custom development. 
+                                    WordPress is a popular CMS (Content Management System) that allows you to create websites quickly, 
+                                    while custom development offers total flexibility but requires more time and resources. 
+                                    In this article we analyze the advantages and disadvantages of each option to help you make the best decision for your project.
+                                </span>
+                            </p>
+                        </div>
+                        
+                        <!-- Table of Contents -->
+                        <div class="blog-toc mb-5 p-4 bg-light rounded">
+                            <h3 class="h5 mb-3 lang-es">En este artículo:</h3>
+                            <h3 class="h5 mb-3 lang-en">In this article:</h3>
+                            <ul class="mb-0">
+                                <li class="mb-2">
+                                    <a href="#que-es-wordpress" class="text-decoration-none luxury-link lang-es">¿Qué es WordPress?</a>
+                                    <a href="#what-is-wordpress" class="text-decoration-none luxury-link lang-en">What is WordPress?</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#que-es-desarrollo-personalizado" class="text-decoration-none luxury-link lang-es">¿Qué es el desarrollo personalizado?</a>
+                                    <a href="#what-is-custom-development" class="text-decoration-none luxury-link lang-en">What is custom development?</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#ventajas-wordpress" class="text-decoration-none luxury-link lang-es">Ventajas de WordPress</a>
+                                    <a href="#wordpress-advantages" class="text-decoration-none luxury-link lang-en">WordPress Advantages</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#desventajas-wordpress" class="text-decoration-none luxury-link lang-es">Desventajas de WordPress</a>
+                                    <a href="#wordpress-disadvantages" class="text-decoration-none luxury-link lang-en">WordPress Disadvantages</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#ventajas-desarrollo-personalizado" class="text-decoration-none luxury-link lang-es">Ventajas del desarrollo personalizado</a>
+                                    <a href="#custom-development-advantages" class="text-decoration-none luxury-link lang-en">Custom Development Advantages</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#desventajas-desarrollo-personalizado" class="text-decoration-none luxury-link lang-es">Desventajas del desarrollo personalizado</a>
+                                    <a href="#custom-development-disadvantages" class="text-decoration-none luxury-link lang-en">Custom Development Disadvantages</a>
+                                </li>
+                                <li class="mb-2">
+                                    <a href="#cuando-elegir-wordpress" class="text-decoration-none luxury-link lang-es">¿Cuándo elegir WordPress?</a>
+                                    <a href="#when-to-choose-wordpress" class="text-decoration-none luxury-link lang-en">When to Choose WordPress?</a>
+                                </li>
+                                <li>
+                                    <a href="#cuando-elegir-desarrollo-personalizado" class="text-decoration-none luxury-link lang-es">¿Cuándo elegir desarrollo personalizado?</a>
+                                    <a href="#when-to-choose-custom-development" class="text-decoration-none luxury-link lang-en">When to Choose Custom Development?</a>
+                                </li>
+                            </ul>
+                        </div>
+                        
+                        <!-- What is WordPress -->
+                        <div id="que-es-wordpress" id="what-is-wordpress" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">¿Qué es WordPress?</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">What is WordPress?</h2>
+                            
+                            <p class="lang-es">
+                                WordPress es un sistema de gestión de contenidos (CMS) de código abierto que permite crear y gestionar sitios web sin necesidad de conocimientos avanzados de programación. 
+                                Es la plataforma más popular del mundo, impulsando más del 40% de todos los sitios web en Internet.
+                            </p>
+                            <p class="lang-en">
+                                WordPress is an open-source content management system (CMS) that allows you to create and manage websites without needing advanced programming knowledge. 
+                                It is the most popular platform in the world, powering over 40% of all websites on the Internet.
+                            </p>
+                            
+                            <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Fácil de usar</h6>
+                                            <h6 class="fw-bold lang-en">Easy to use</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Interfaz intuitiva para gestionar contenido
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Intuitive interface for content management
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Amplia comunidad</h6>
+                                            <h6 class="fw-bold lang-en">Large community</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Miles de plugins y temas disponibles
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Thousands of plugins and themes available
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">SEO amigable</h6>
+                                            <h6 class="fw-bold lang-en">SEO friendly</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Estructura optimizada para motores de búsqueda
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Search engine optimized structure
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Actualizaciones regulares</h6>
+                                            <h6 class="fw-bold lang-en">Regular updates</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Mejoras de seguridad y funcionalidad
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Security and functionality improvements
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- What is Custom Development -->
+                        <div id="que-es-desarrollo-personalizado" id="what-is-custom-development" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">¿Qué es el desarrollo personalizado?</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">What is custom development?</h2>
+                            
+                            <p class="lang-es">
+                                El desarrollo personalizado implica crear un sitio web desde cero utilizando tecnologías como HTML, CSS, JavaScript y frameworks como React, Vue o Angular. 
+                                Esto permite un control total sobre cada aspecto del sitio web, desde el diseño hasta la funcionalidad.
+                            </p>
+                            <p class="lang-en">
+                                Custom development involves creating a website from scratch using technologies like HTML, CSS, JavaScript and frameworks like React, Vue or Angular. 
+                                This allows total control over every aspect of the website, from design to functionality.
+                            </p>
+                            
+                            <div class="row mt-4">
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-gear-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Control total</h6>
+                                            <h6 class="fw-bold lang-en">Total control</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Diseño y funcionalidad completamente personalizados
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Completely customized design and functionality
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-gear-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Rendimiento optimizado</h6>
+                                            <h6 class="fw-bold lang-en">Optimized performance</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Código específico para tus necesidades
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Specific code for your needs
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-gear-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Escalabilidad</h6>
+                                            <h6 class="fw-bold lang-en">Scalability</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Arquitectura diseñada para crecimiento futuro
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Architecture designed for future growth
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="d-flex align-items-start mb-3">
+                                        <i class="bi bi-gear-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Seguridad avanzada</h6>
+                                            <h6 class="fw-bold lang-en">Advanced security</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Menos vulnerabilidades conocidas
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                Fewer known vulnerabilities
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- WordPress Advantages -->
+                        <div id="ventajas-wordpress" id="wordpress-advantages" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">Ventajas de WordPress</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">WordPress Advantages</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-primary bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-lightning-charge-fill text-primary fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Rápida implementación</h5>
+                                                <h5 class="card-title mb-0 lang-en">Quick implementation</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Puedes tener un sitio web funcional en cuestión de horas o días, no semanas o meses.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                You can have a functional website in hours or days, not weeks or months.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-primary bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-currency-dollar text-primary fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Costo reducido</h5>
+                                                <h5 class="card-title mb-0 lang-en">Reduced cost</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Menor inversión inicial gracias a temas y plugins preconstruidos.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Lower initial investment thanks to pre-built themes and plugins.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-primary bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-people-fill text-primary fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Fácil de gestionar</h5>
+                                                <h5 class="card-title mb-0 lang-en">Easy to manage</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Interfaz intuitiva que permite a no técnicos gestionar contenido fácilmente.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Intuitive interface that allows non-technical users to manage content easily.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-primary bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-puzzle-fill text-primary fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Ecosistema extenso</h5>
+                                                <h5 class="card-title mb-0 lang-en">Extensive ecosystem</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Miles de plugins y temas para ampliar funcionalidades sin programación.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Thousands of plugins and themes to extend functionality without programming.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- WordPress Disadvantages -->
+                        <div id="desventajas-wordpress" id="wordpress-disadvantages" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">Desventajas de WordPress</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">WordPress Disadvantages</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-warning bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-exclamation-triangle-fill text-warning fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Limitaciones de diseño</h5>
+                                                <h5 class="card-title mb-0 lang-en">Design limitations</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Puede ser difícil lograr diseños completamente únicos sin conocimientos técnicos.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                It can be difficult to achieve completely unique designs without technical knowledge.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-warning bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-exclamation-triangle-fill text-warning fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Problemas de rendimiento</h5>
+                                                <h5 class="card-title mb-0 lang-en">Performance issues</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Muchos plugins pueden ralentizar el sitio y afectar la experiencia de usuario.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Many plugins can slow down the site and affect user experience.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-warning bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-exclamation-triangle-fill text-warning fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Vulnerabilidades de seguridad</h5>
+                                                <h5 class="card-title mb-0 lang-en">Security vulnerabilities</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Es un objetivo popular para hackers, requiere mantenimiento constante.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                It's a popular target for hackers, requires constant maintenance.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-warning bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-exclamation-triangle-fill text-warning fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Dependencia de plugins</h5>
+                                                <h5 class="card-title mb-0 lang-en">Plugin dependency</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Los plugins pueden dejar de actualizarse o volverse incompatibles.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Plugins can stop being updated or become incompatible.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Custom Development Advantages -->
+                        <div id="ventajas-desarrollo-personalizado" id="custom-development-advantages" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">Ventajas del desarrollo personalizado</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">Custom Development Advantages</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-success bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-brush-fill text-success fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Diseño único</h5>
+                                                <h5 class="card-title mb-0 lang-en">Unique design</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Total libertad creativa para crear una experiencia de usuario completamente personalizada.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Total creative freedom to create a completely customized user experience.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-success bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-speedometer2 text-success fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Rendimiento óptimo</h5>
+                                                <h5 class="card-title mb-0 lang-en">Optimal performance</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Código optimizado específicamente para tus necesidades, sin bloat innecesario.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Code optimized specifically for your needs, without unnecessary bloat.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-success bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-shield-check text-success fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Seguridad avanzada</h5>
+                                                <h5 class="card-title mb-0 lang-en">Advanced security</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Menos vulnerabilidades conocidas y arquitectura de seguridad personalizada.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Fewer known vulnerabilities and customized security architecture.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-success bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-arrow-up-right-square text-success fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Escalabilidad</h5>
+                                                <h5 class="card-title mb-0 lang-en">Scalability</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Arquitectura diseñada específicamente para el crecimiento futuro de tu negocio.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Architecture specifically designed for your business's future growth.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Custom Development Disadvantages -->
+                        <div id="desventajas-desarrollo-personalizado" id="custom-development-disadvantages" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">Desventajas del desarrollo personalizado</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">Custom Development Disadvantages</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-danger bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-clock-fill text-danger fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Tiempo de desarrollo</h5>
+                                                <h5 class="card-title mb-0 lang-en">Development time</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Requiere más tiempo para planificar, diseñar, desarrollar y probar.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Requires more time to plan, design, develop and test.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-danger bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-currency-dollar text-danger fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Costo elevado</h5>
+                                                <h5 class="card-title mb-0 lang-en">Higher cost</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Inversión inicial significativamente mayor que con WordPress.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Significantly higher initial investment than with WordPress.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-danger bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-person-gear text-danger fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Mantenimiento técnico</h5>
+                                                <h5 class="card-title mb-0 lang-en">Technical maintenance</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Requiere conocimientos técnicos para gestionar y actualizar el sitio.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Requires technical knowledge to manage and update the site.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-4">
+                                    <div class="card border-0 h-100 shadow-sm">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="bg-danger bg-opacity-10 p-2 rounded me-3">
+                                                    <i class="bi bi-tools text-danger fs-4"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Dependencia del desarrollador</h5>
+                                                <h5 class="card-title mb-0 lang-en">Developer dependency</h5>
+                                            </div>
+                                            <p class="card-text text-muted lang-es">
+                                                Cambios y actualizaciones generalmente requieren intervención del desarrollador.
+                                            </p>
+                                            <p class="card-text text-muted lang-en">
+                                                Changes and updates generally require developer intervention.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- When to Choose WordPress -->
+                        <div id="cuando-elegir-wordpress" id="when-to-choose-wordpress" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">¿Cuándo elegir WordPress?</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">When to Choose WordPress?</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Blogs y sitios de contenido</h6>
+                                            <h6 class="fw-bold lang-en">Blogs and content sites</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                WordPress fue diseñado originalmente para blogs y maneja contenido excelentemente.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                WordPress was originally designed for blogs and handles content excellently.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Presupuesto limitado</h6>
+                                            <h6 class="fw-bold lang-en">Limited budget</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando necesitas un sitio web funcional con una inversión inicial reducida.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When you need a functional website with a reduced initial investment.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Plazos ajustados</h6>
+                                            <h6 class="fw-bold lang-en">Tight deadlines</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando necesitas lanzar rápidamente y realizar cambios frecuentes.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When you need to launch quickly and make frequent changes.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-success me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Equipo no técnico</h6>
+                                            <h6 class="fw-bold lang-en">Non-technical team</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando el contenido será gestionado por personas sin conocimientos técnicos.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When content will be managed by people without technical knowledge.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- When to Choose Custom Development -->
+                        <div id="cuando-elegir-desarrollo-personalizado" id="when-to-choose-custom-development" class="mb-5">
+                            <h2 class="h3 fw-bold mb-3 lang-es luxury-heading">¿Cuándo elegir desarrollo personalizado?</h2>
+                            <h2 class="h3 fw-bold mb-3 lang-en luxury-heading">When to Choose Custom Development?</h2>
+                            
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Aplicaciones web complejas</h6>
+                                            <h6 class="fw-bold lang-en">Complex web applications</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando necesitas funcionalidades específicas que WordPress no puede proporcionar fácilmente.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When you need specific functionalities that WordPress cannot easily provide.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Marca única</h6>
+                                            <h6 class="fw-bold lang-en">Unique brand</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando tu identidad visual requiere un diseño completamente personalizado.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When your visual identity requires a completely customized design.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Alto rendimiento</h6>
+                                            <h6 class="fw-bold lang-en">High performance</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando la velocidad y eficiencia son críticas para tu negocio.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When speed and efficiency are critical to your business.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="col-md-6 mb-3">
+                                    <div class="d-flex align-items-start">
+                                        <i class="bi bi-check-circle-fill text-primary me-2 mt-1"></i>
+                                        <div>
+                                            <h6 class="fw-bold lang-es">Escalabilidad a largo plazo</h6>
+                                            <h6 class="fw-bold lang-en">Long-term scalability</h6>
+                                            <p class="small text-muted mb-0 lang-es">
+                                                Cuando anticipas un crecimiento significativo y necesitas una base sólida.
+                                            </p>
+                                            <p class="small text-muted mb-0 lang-en">
+                                                When you anticipate significant growth and need a solid foundation.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Conclusion -->
+                        <div class="mb-5 p-4 bg-light rounded">
+                            <h3 class="h4 fw-bold mb-3 lang-es luxury-heading">Conclusión</h3>
+                            <h3 class="h4 fw-bold mb-3 lang-en luxury-heading">Conclusion</h3>
+                            
+                            <p class="lang-es mb-3">
+                                La elección entre WordPress y desarrollo personalizado depende completamente de tus necesidades específicas, presupuesto y objetivos a largo plazo.
+                            </p>
+                            <p class="lang-en mb-3">
+                                The choice between WordPress and custom development depends entirely on your specific needs, budget and long-term goals.
+                            </p>
+                            
+                            <p class="lang-es mb-0">
+                                <strong>WordPress</strong> es ideal para proyectos con presupuesto limitado, plazos ajustados y equipos no técnicos que necesitan gestionar contenido regularmente.
+                                <strong>Desarrollo personalizado</strong> es la mejor opción para aplicaciones web complejas, marcas que requieren diseño único y proyectos que priorizan rendimiento y escalabilidad.
+                            </p>
+                            <p class="lang-en mb-0">
+                                <strong>WordPress</strong> is ideal for projects with limited budget, tight deadlines and non-technical teams that need to manage content regularly.
+                                <strong>Custom development</strong> is the best option for complex web applications, brands that require unique design and projects that prioritize performance and scalability.
+                            </p>
+                        </div>
+                        
+                        <!-- Call to Action -->
+                        <div class="text-center py-4">
+                            <h4 class="mb-3 lang-es">¿Necesitas ayuda con tu proyecto web?</h4>
+                            <h4 class="mb-3 lang-en">Need help with your web project?</h4>
+                            
+                            <p class="mb-4 lang-es">
+                                En SalvonixTech podemos asesorarte sobre la mejor opción para tu proyecto y desarrollarla para ti.
+                            </p>
+                            <p class="mb-4 lang-en">
+                                At SalvonixTech we can advise you on the best option for your project and develop it for you.
+                            </p>
+                            
+                            <div class="d-flex justify-content-center flex-wrap gap-3">
+                                <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-es">
+                                    Contactar Ahora <i class="bi bi-arrow-right ms-2"></i>
+                                </a>
+                                <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-en">
+                                    Contact Now <i class="bi bi-arrow-right ms-2"></i>
+                                </a>
+                                
+                                <a href="/services" class="btn btn-outline-dark btn-lg px-4 luxury-btn lang-es">
+                                    Ver Servicios
+                                </a>
+                                <a href="/services" class="btn btn-outline-dark btn-lg px-4 luxury-btn lang-en">
+                                    View Services
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Article Meta -->
+                    <div class="d-flex flex-wrap justify-content-between align-items-center py-4 border-top">
+                        <div class="d-flex flex-wrap gap-2 mb-3">
+                            <span class="badge bg-secondary fs-6">WordPress</span>
+                            <span class="badge bg-secondary fs-6">Desarrollo Web</span>
+                            <span class="badge bg-secondary fs-6">CMS</span>
+                        </div>
+                        
+                        <div class="d-flex gap-2 mb-3">
+                            <button class="btn btn-outline-dark btn-sm luxury-btn">
+                                <i class="bi bi-heart"></i>
+                            </button>
+                            <button class="btn btn-outline-dark btn-sm luxury-btn">
+                                <i class="bi bi-share"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <!-- Author Bio -->
+                    <div class="card border-0 shadow-sm mb-5">
+                        <div class="card-body">
+                            <div class="row align-items-center">
+                                <div class="col-md-2 text-center mb-3 mb-md-0">
+                                    <div class="author-avatar mx-auto">
+                                        <i class="bi bi-person-circle fs-1 text-muted"></i>
+                                    </div>
+                                </div>
+                                <div class="col-md-10">
+                                    <h5 class="card-title lang-es">Equipo SalvonixTech</h5>
+                                    <h5 class="card-title lang-en">SalvonixTech Team</h5>
+                                    <p class="card-text text-muted lang-es">
+                                        Especialistas en desarrollo web y móvil con sede en Barcelona. Combinamos creatividad y tecnología para crear soluciones digitales que impulsan negocios.
+                                    </p>
+                                    <p class="card-text text-muted lang-en">
+                                        Web and mobile development specialists based in Barcelona. We combine creativity and technology to create digital solutions that drive businesses.
+                                    </p>
+                                    <div class="d-flex gap-3">
+                                        <a href="#" class="text-decoration-none"><i class="bi bi-linkedin"></i></a>
+                                        <a href="#" class="text-decoration-none"><i class="bi bi-twitter"></i></a>
+                                        <a href="#" class="text-decoration-none"><i class="bi bi-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Related Articles -->
+                    <div class="mb-5">
+                        <h3 class="h4 fw-bold mb-4 lang-es luxury-heading">Artículos Relacionados</h3>
+                        <h3 class="h4 fw-bold mb-4 lang-en luxury-heading">Related Articles</h3>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Tendencias Desarrollo Web 2024" style="height: 180px; object-fit: cover;">
+                                        <div class="blog-category">Desarrollo Web</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 15 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 15, 2024</div>
+                                        <h5 class="card-title lang-es">Tendencias en Desarrollo Web para 2024</h5>
+                                        <h5 class="card-title lang-en">Web Development Trends for 2024</h5>
+                                        <a href="blog/tendencias-desarrollo-web-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/web-development-trends-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Optimización SEO Técnica" style="height: 180px; object-fit: cover;">
+                                        <div class="blog-category">SEO</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 1 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 1, 2024</div>
+                                        <h5 class="card-title lang-es">Guía Completa de SEO Técnico para 2024</h5>
+                                        <h5 class="card-title lang-en">Complete Technical SEO Guide for 2024</h5>
+                                        <a href="blog/guia-seo-tecnico-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Comments Section -->
+                    <div class="mb-5">
+                        <h3 class="h4 fw-bold mb-4 lang-es luxury-heading">Comentarios</h3>
+                        <h3 class="h4 fw-bold mb-4 lang-en luxury-heading">Comments</h3>
+                        
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body">
+                                <p class="text-center text-muted lang-es">
+                                    Los comentarios están cerrados por el momento. Si tienes preguntas, contáctanos directamente.
+                                </p>
+                                <p class="text-center text-muted lang-en">
+                                    Comments are closed for now. If you have questions, contact us directly.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Table of Contents Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">En este artículo</h5>
+                                <h5 class="card-title lang-en mb-3">In this article</h5>
+                                <div class="toc-nav">
+                                    <a href="#que-es-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        ¿Qué es WordPress?
+                                    </a>
+                                    <a href="#que-es-desarrollo-personalizado" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        ¿Qué es el desarrollo personalizado?
+                                    </a>
+                                    <a href="#ventajas-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        Ventajas de WordPress
+                                    </a>
+                                    <a href="#desventajas-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        Desventajas de WordPress
+                                    </a>
+                                    <a href="#ventajas-desarrollo-personalizado" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        Ventajas del desarrollo personalizado
+                                    </a>
+                                    <a href="#desventajas-desarrollo-personalizado" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        Desventajas del desarrollo personalizado
+                                    </a>
+                                    <a href="#cuando-elegir-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-es">
+                                        ¿Cuándo elegir WordPress?
+                                    </a>
+                                    <a href="#cuando-elegir-desarrollo-personalizado" class="d-block py-2 text-decoration-none luxury-link lang-es">
+                                        ¿Cuándo elegir desarrollo personalizado?
+                                    </a>
+                                    
+                                    <!-- English version -->
+                                    <a href="#what-is-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        What is WordPress?
+                                    </a>
+                                    <a href="#what-is-custom-development" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        What is custom development?
+                                    </a>
+                                    <a href="#wordpress-advantages" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        WordPress Advantages
+                                    </a>
+                                    <a href="#wordpress-disadvantages" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        WordPress Disadvantages
+                                    </a>
+                                    <a href="#custom-development-advantages" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        Custom Development Advantages
+                                    </a>
+                                    <a href="#custom-development-disadvantages" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        Custom Development Disadvantages
+                                    </a>
+                                    <a href="#when-to-choose-wordpress" class="d-block py-2 text-decoration-none border-bottom luxury-link lang-en">
+                                        When to Choose WordPress?
+                                    </a>
+                                    <a href="#when-to-choose-custom-development" class="d-block py-2 text-decoration-none luxury-link lang-en">
+                                        When to Choose Custom Development?
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Popular Posts Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Artículos Populares</h5>
+                                <h5 class="card-title lang-en mb-3">Popular Articles</h5>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/tendencias-desarrollo-web-2024" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Tendencias en Desarrollo Web para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Web Development Trends for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 15 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 15, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/react-native-vs-flutter" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">React Native vs Flutter: ¿Cuál Elegir?</h6>
+                                        <h6 class="mb-1 lang-en">React Native vs Flutter: Which to Choose?</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 8 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 8, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post">
+                                    <a href="blog/guia-seo-tecnico-2024" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Guía Completa de SEO Técnico para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Complete Technical SEO Guide for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 1 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 1, 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Newsletter Widget -->
+                        <div class="card border-0 shadow-sm luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Suscríbete al Blog</h5>
+                                <h5 class="card-title lang-en mb-3">Subscribe to Blog</h5>
+                                <p class="card-text text-muted small lang-es">
+                                    Recibe las últimas noticias y tutoriales en desarrollo web y móvil.
+                                </p>
+                                <p class="card-text text-muted small lang-en">
+                                    Get the latest news and tutorials in web and mobile development.
+                                </p>
+                                <div class="input-group mb-2">
+                                    <input type="email" class="form-control" placeholder="Tu correo electrónico" aria-label="Email">
+                                </div>
+                                <button class="btn btn-dark w-100 luxury-btn lang-es">Suscribirse</button>
+                                <button class="btn btn-dark w-100 luxury-btn lang-en">Subscribe</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">¿Listo para tu próximo proyecto?</h2>
+                    <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Ready for your next project?</h2>
+                    
+                    <p class="lead mb-4 lang-es">
+                        Contáctanos hoy mismo para una consulta gratuita y descubre cómo podemos ayudarte a crear la solución web perfecta para tu negocio.
+                    </p>
+                    <p class="lead mb-4 lang-en">
+                        Contact us today for a free consultation and discover how we can help you create the perfect web solution for your business.
+                    </p>
+                    
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-es">
+                            Contactar Ahora <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-en">
+                            Contact Now <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        
+                        <a href="/services" class="btn btn-outline-dark btn-lg px-4 luxury-btn lang-es">
+                            Ver Servicios
+                        </a>
+                        <a href="/services" class="btn btn-outline-dark btn-lg px-4 luxury-btn lang-en">
+                            View Services
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 81  </p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 81 </p>
+                                <p class="mb-0 text-light">08904 L'Hospitalet de Llobregat, Barcelona, España</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34631244993" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34631244993" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,993 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/BlogPosting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Mejores Prácticas en Desarrollo con React | SalvonixTech Barcelona</title>
+    <meta name="description" content="Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables y mantenibles.">
+    <meta name="keywords" content="react, mejores prácticas, desarrollo web, javascript, frontend, salvonixtech">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog/mejores-practicas-react">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog/mejores-practicas-react">
+    <meta property="og:title" content="Mejores Prácticas en Desarrollo con React | SalvonixTech Barcelona">
+    <meta property="og:description" content="Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables y mantenibles.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog/mejores-practicas-react">
+    <meta property="twitter:title" content="Mejores Prácticas en Desarrollo con React | SalvonixTech Barcelona">
+    <meta property="twitter:description" content="Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables y mantenibles.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="ES-CT">
+    <meta name="geo.placename" content="Barcelona">
+    <meta name="geo.position" content="41.3851;2.1734">
+    <meta name="ICBM" content="41.3851, 2.1734">
+    <meta name="language" content="es-ES">
+    <meta name="rating" content="general">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="copyright" content="Copyright 2025 SalvonixTech">
+    <meta name="company" content="SalvonixTech">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Mejores Prácticas en Desarrollo con React",
+      "description": "Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables y mantenibles.",
+      "datePublished": "2024-02-08",
+      "dateModified": "2024-02-08",
+      "author": {
+        "@type": "Person",
+        "name": "Equipo SalvonixTech"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog/mejores-practicas-react"
+      },
+      "url": "https://www.salvonixtech.net/blog/mejores-practicas-react",
+      "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "keywords": "react, mejores prácticas, desarrollo web, javascript, frontend",
+      "articleSection": "React",
+      "articleBody": "En este artículo exploramos las mejores prácticas para desarrollar aplicaciones React escalables y mantenibles, incluyendo estructura de proyectos, hooks, gestión de estado y patrones de componentes."
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Prism.js for code highlighting -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css">
+    
+    <style>
+        .code-block {
+            background-color: #1e1e1e;
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            overflow-x: auto;
+        }
+        
+        .best-practice {
+            border-left: 4px solid #c2410c;
+            padding-left: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .practice-icon {
+            background-color: #c2410c;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 1rem;
+        }
+        
+        .table-of-contents {
+            position: sticky;
+            top: 100px;
+            background-color: #f8f9fa;
+            border-radius: 8px;
+            padding: 1.5rem;
+        }
+        
+        .table-of-contents ul {
+            padding-left: 1rem;
+        }
+        
+        .table-of-contents li {
+            margin-bottom: 0.5rem;
+        }
+        
+        .table-of-contents a {
+            text-decoration: none;
+            color: #495057;
+            transition: color 0.3s;
+        }
+        
+        .table-of-contents a:hover {
+            color: #c2410c;
+        }
+        
+        .blog-content img {
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        
+        .tip-box {
+            background-color: #e7f3ff;
+            border-left: 4px solid #0d6efd;
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+        }
+        
+        .warning-box {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1.5rem;
+            border-radius: 0 8px 8px 0;
+            margin: 1.5rem 0;
+        }
+    </style>
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+ <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/services" itemprop="url">
+                                <span class="lang-es">Services</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Post Hero Section -->
+    <section class="blog-post-hero luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-10 mx-auto">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/" class="text-white-50">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/blog" class="text-white-50">Blog</a></li>
+                            <li class="breadcrumb-item"><a href="#" class="text-white-50">React</a></li>
+                            <li class="breadcrumb-item active text-white" aria-current="page">Mejores Prácticas</li>
+                        </ol>
+                    </nav>
+                    
+                    <div class="blog-category mb-3">React</div>
+                    
+                    <h1 class="display-4 fw-bold mb-3 lang-es" itemprop="headline">Mejores Prácticas en Desarrollo con React</h1>
+                    <h1 class="display-4 fw-bold mb-3 lang-en" itemprop="headline">Best Practices in React Development</h1>
+                    
+                    <p class="lead mb-4 lang-es" itemprop="description">
+                        Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables y mantenibles.
+                    </p>
+                    <p class="lead mb-4 lang-en" itemprop="description">
+                        Complete guide with best practices and patterns for developing scalable React applications.
+                    </p>
+                    
+                    <div class="d-flex align-items-center flex-wrap gap-4">
+                        <div class="d-flex align-items-center">
+                            <div class="avatar-sm me-2">
+                                <div class="avatar-initials bg-accent text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 40px; height: 40px;">
+                                    ST
+                                </div>
+                            </div>
+                            <div>
+                                <span class="d-block fw-semibold">Equipo SalvonixTech</span>
+                                <span class="text-white-50 lang-es"><i class="bi bi-calendar me-1"></i> 8 Febrero, 2024</span>
+                                <span class="text-white-50 lang-en"><i class="bi bi-calendar me-1"></i> February 8, 2024</span>
+                            </div>
+                        </div>
+                        
+                        <div class="d-flex align-items-center">
+                            <span class="text-white-50 me-2 lang-es">Tiempo de lectura:</span>
+                            <span class="text-white-50 me-2 lang-en">Reading time:</span>
+                            <span class="fw-semibold">12 min</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Post Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <article class="blog-content" itemprop="articleBody">
+                        <div class="mb-4">
+                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                 alt="React Development" class="img-fluid w-100 rounded">
+                        </div>
+                        
+                        <p class="lead lang-es">
+                            React se ha convertido en una de las bibliotecas más populares para el desarrollo de interfaces de usuario. 
+                            Sin embargo, desarrollar aplicaciones React escalables y mantenibles requiere seguir ciertas mejores prácticas 
+                            y patrones establecidos por la comunidad.
+                        </p>
+                        <p class="lead lang-en">
+                            React has become one of the most popular libraries for user interface development. 
+                            However, developing scalable and maintainable React applications requires following certain best practices 
+                            and patterns established by the community.
+                        </p>
+                        
+                        <div class="tip-box">
+                            <div class="d-flex">
+                                <i class="bi bi-lightbulb text-primary fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="lang-es">Consejo Profesional</h5>
+                                    <h5 class="lang-en">Pro Tip</h5>
+                                    <p class="mb-0 lang-es">
+                                        Estas prácticas han sido probadas en proyectos de producción y ayudan a prevenir problemas comunes 
+                                        en el desarrollo con React.
+                                    </p>
+                                    <p class="mb-0 lang-en">
+                                        These practices have been tested in production projects and help prevent common problems 
+                                        in React development.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es" id="estructura-proyecto">1. Estructura de Proyecto</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en" id="project-structure">1. Project Structure</h2>
+                        
+                        <p class="lang-es">
+                            Una estructura de proyecto bien organizada es fundamental para la escalabilidad y mantenibilidad. 
+                            Recomendamos la siguiente estructura:
+                        </p>
+                        <p class="lang-en">
+                            A well-organized project structure is essential for scalability and maintainability. 
+                            We recommend the following structure:
+                        </p>
+                        
+                        <div class="code-block">
+                            <pre><code class="language-javascript">
+src/
+├── components/          # Componentes reutilizables
+│   ├── common/         # Componentes comunes (Button, Input, etc.)
+│   ├── forms/          # Componentes de formulario
+│   └── layout/         # Componentes de diseño (Header, Footer, etc.)
+├── pages/              # Componentes de página
+├── hooks/              # Custom hooks
+├── services/           # Lógica de API y servicios
+├── utils/              # Utilidades y helpers
+├── constants/          # Constantes de la aplicación
+├── contexts/           # React contexts
+├── styles/             # Estilos globales y temas
+└── assets/             # Imágenes, fuentes, etc.
+                            </code></pre>
+                        </div>
+                        
+                        <div class="best-practice">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="practice-icon">
+                                    <i class="bi bi-check-lg"></i>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold lang-es">Organización por funcionalidad</h4>
+                                    <h4 class="h5 fw-bold lang-en">Organization by functionality</h4>
+                                    <p class="lang-es mb-0">
+                                        Agrupa los archivos por funcionalidad en lugar de por tipo. Esto hace que sea más fácil 
+                                        encontrar y modificar código relacionado.
+                                    </p>
+                                    <p class="lang-en mb-0">
+                                        Group files by functionality rather than by type. This makes it easier 
+                                        to find and modify related code.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es" id="componentes-funcionales">2. Componentes Funcionales y Hooks</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en" id="functional-components">2. Functional Components and Hooks</h2>
+                        
+                        <p class="lang-es">
+                            Desde la introducción de los Hooks en React 16.8, los componentes funcionales se han convertido 
+                            en el estándar. Aquí hay algunas mejores prácticas para su uso:
+                        </p>
+                        <p class="lang-en">
+                            Since the introduction of Hooks in React 16.8, functional components have become 
+                            the standard. Here are some best practices for their use:
+                        </p>
+                        
+                        <h3 class="h4 fw-bold mt-4 mb-3 lang-es">useState y useEffect</h3>
+                        <h3 class="h4 fw-bold mt-4 mb-3 lang-en">useState and useEffect</h3>
+                        
+                        <div class="code-block">
+                            <pre><code class="language-javascript">
+// ✅ Buen uso de useState y useEffect
+import React, { useState, useEffect } from 'react';
+
+function UserProfile({ userId }) {
+  const [user, setUser] = useState(null);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState(null);
+
+  useEffect(() => {
+    const fetchUser = async () => {
+      try {
+        setLoading(true);
+        const userData = await userService.getUser(userId);
+        setUser(userData);
+      } catch (err) {
+        setError(err.message);
+      } finally {
+        setLoading(false);
+      }
+    };
+
+    fetchUser();
+  }, [userId]); // Dependencia correcta
+
+  if (loading) return &lt;div&gt;Cargando...&lt;/div&gt;;
+  if (error) return &lt;div&gt;Error: {error}&lt;/div&gt;;
+  if (!user) return &lt;div&gt;Usuario no encontrado&lt;/div&gt;;
+
+  return (
+    &lt;div&gt;
+      &lt;h1&gt;{user.name}&lt;/h1&gt;
+      &lt;p&gt;{user.email}&lt;/p&gt;
+    &lt;/div&gt;
+  );
+}
+                            </code></pre>
+                        </div>
+                        
+                        <div class="warning-box">
+                            <div class="d-flex">
+                                <i class="bi bi-exclamation-triangle text-warning fs-4 me-3"></i>
+                                <div>
+                                    <h5 class="lang-es">Evita dependencias incorrectas</h5>
+                                    <h5 class="lang-en">Avoid incorrect dependencies</h5>
+                                    <p class="mb-0 lang-es">
+                                        Siempre incluye todas las dependencias en el array de useEffect. 
+                                        Usa eslint-plugin-react-hooks para detectar dependencias faltantes.
+                                    </p>
+                                    <p class="mb-0 lang-en">
+                                        Always include all dependencies in the useEffect array. 
+                                        Use eslint-plugin-react-hooks to detect missing dependencies.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es" id="gestion-estado">3. Gestión de Estado</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en" id="state-management">3. State Management</h2>
+                        
+                        <p class="lang-es">
+                            Elegir la estrategia correcta para la gestión de estado es crucial. Aquí hay algunas recomendaciones:
+                        </p>
+                        <p class="lang-en">
+                            Choosing the right strategy for state management is crucial. Here are some recommendations:
+                        </p>
+                        
+                        <ul class="lang-es">
+                            <li><strong>Estado Local:</strong> Usa useState para estado que solo afecta a un componente</li>
+                            <li><strong>Estado Global:</strong> Considera Context API para estado compartido entre pocos componentes</li>
+                            <li><strong>Estado Complejo:</strong> Usa bibliotecas como Redux Toolkit o Zustand para aplicaciones grandes</li>
+                        </ul>
+                        
+                        <ul class="lang-en">
+                            <li><strong>Local State:</strong> Use useState for state that only affects one component</li>
+                            <li><strong>Global State:</strong> Consider Context API for state shared between few components</li>
+                            <li><strong>Complex State:</strong> Use libraries like Redux Toolkit or Zustand for large applications</li>
+                        </ul>
+                        
+                        <div class="code-block">
+                            <pre><code class="language-javascript">
+// ✅ Ejemplo de Context API para estado global
+import React, { createContext, useContext, useReducer } from 'react';
+
+const AppStateContext = createContext();
+
+const initialState = {
+  user: null,
+  theme: 'light',
+  notifications: []
+};
+
+function appReducer(state, action) {
+  switch (action.type) {
+    case 'SET_USER':
+      return { ...state, user: action.payload };
+    case 'SET_THEME':
+      return { ...state, theme: action.payload };
+    case 'ADD_NOTIFICATION':
+      return { 
+        ...state, 
+        notifications: [...state.notifications, action.payload] 
+      };
+    default:
+      return state;
+  }
+}
+
+export function AppStateProvider({ children }) {
+  const [state, dispatch] = useReducer(appReducer, initialState);
+  
+  return (
+    &lt;AppStateContext.Provider value={{ state, dispatch }}&gt;
+      {children}
+    &lt;/AppStateContext.Provider&gt;
+  );
+}
+
+export function useAppState() {
+  const context = useContext(AppStateContext);
+  if (!context) {
+    throw new Error('useAppState must be used within AppStateProvider');
+  }
+  return context;
+}
+                            </code></pre>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es" id="rendimiento">4. Optimización de Rendimiento</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en" id="performance">4. Performance Optimization</h2>
+                        
+                        <p class="lang-es">
+                            React es rápido por defecto, pero en aplicaciones grandes es importante optimizar el rendimiento:
+                        </p>
+                        <p class="lang-en">
+                            React is fast by default, but in large applications it's important to optimize performance:
+                        </p>
+                        
+                        <h3 class="h4 fw-bold mt-4 mb-3 lang-es">React.memo, useMemo y useCallback</h3>
+                        <h3 class="h4 fw-bold mt-4 mb-3 lang-en">React.memo, useMemo and useCallback</h3>
+                        
+                        <div class="code-block">
+                            <pre><code class="language-javascript">
+// ✅ Uso correcto de useMemo y useCallback
+import React, { useState, useMemo, useCallback } from 'react';
+
+function ExpensiveComponent({ items, onItemClick }) {
+  // useMemo para cálculos costosos
+  const processedItems = useMemo(() => {
+    return items.map(item => ({
+      ...item,
+      computedValue: heavyComputation(item)
+    }));
+  }, [items]); // Solo se recalcula cuando items cambia
+
+  // useCallback para funciones estables
+  const handleClick = useCallback((itemId) => {
+    onItemClick(itemId);
+  }, [onItemClick]); // Solo se recrea cuando onItemClick cambia
+
+  return (
+    &lt;div&gt;
+      {processedItems.map(item => (
+        &lt;MemoizedItem 
+          key={item.id} 
+          item={item} 
+          onClick={handleClick} 
+        /&gt;
+      ))}
+    &lt;/div&gt;
+  );
+}
+
+// React.memo para evitar re-renderizados innecesarios
+const MemoizedItem = React.memo(function Item({ item, onClick }) {
+  return (
+    &lt;div onClick={() => onClick(item.id)}&gt;
+      {item.name}
+    &lt;/div&gt;
+  );
+});
+                            </code></pre>
+                        </div>
+                        
+                        <div class="best-practice">
+                            <div class="d-flex align-items-start mb-3">
+                                <div class="practice-icon">
+                                    <i class="bi bi-graph-up-arrow"></i>
+                                </div>
+                                <div>
+                                    <h4 class="h5 fw-bold lang-es">Optimiza solo cuando sea necesario</h4>
+                                    <h4 class="h5 fw-bold lang-en">Optimize only when necessary</h4>
+                                    <p class="lang-es mb-0">
+                                        No optimices prematuramente. Usa React.memo, useMemo y useCallback solo cuando 
+                                        identifiques problemas de rendimiento reales.
+                                    </p>
+                                    <p class="lang-en mb-0">
+                                        Don't optimize prematurely. Use React.memo, useMemo and useCallback only when 
+                                        you identify real performance issues.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es" id="testing">5. Testing</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en" id="testing">5. Testing</h2>
+                        
+                        <p class="lang-es">
+                            Escribir tests es esencial para mantener la calidad del código. Recomendamos:
+                        </p>
+                        <p class="lang-en">
+                            Writing tests is essential to maintain code quality. We recommend:
+                        </p>
+                        
+                        <div class="code-block">
+                            <pre><code class="language-javascript">
+// ✅ Ejemplo de testing con React Testing Library
+import React from 'react';
+import { render, screen, fireEvent } from '@testing-library/react';
+import userEvent from '@testing-library/user-event';
+import SearchForm from './SearchForm';
+
+test('should submit search form with correct value', async () => {
+  const handleSubmit = jest.fn();
+  
+  render(&lt;SearchForm onSubmit={handleSubmit} /&gt;);
+  
+  const searchInput = screen.getByLabelText(/search/i);
+  const submitButton = screen.getByRole('button', { name: /search/i });
+  
+  // Simular interacción del usuario
+  await userEvent.type(searchInput, 'react');
+  await userEvent.click(submitButton);
+  
+  expect(handleSubmit).toHaveBeenCalledWith('react');
+});
+
+test('should display validation error for empty search', async () => {
+  render(&lt;SearchForm onSubmit={jest.fn()} /&gt;);
+  
+  const submitButton = screen.getByRole('button', { name: /search/i });
+  await userEvent.click(submitButton);
+  
+  expect(screen.getByText(/please enter a search term/i)).toBeInTheDocument();
+});
+                            </code></pre>
+                        </div>
+                        
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-es">Conclusión</h2>
+                        <h2 class="h3 fw-bold mt-5 mb-3 lang-en">Conclusion</h2>
+                        
+                        <p class="lang-es">
+                            Seguir estas mejores prácticas te ayudará a desarrollar aplicaciones React más robustas, 
+                            escalables y mantenibles. Recuerda que cada proyecto es único, así que adapta estas 
+                            recomendaciones según tus necesidades específicas.
+                        </p>
+                        <p class="lang-en">
+                            Following these best practices will help you develop more robust, 
+                            scalable and maintainable React applications. Remember that each project is unique, 
+                            so adapt these recommendations according to your specific needs.
+                        </p>
+                        
+                        <div class="d-flex align-items-center mt-5 pt-4 border-top">
+                            <div class="avatar-sm me-3">
+                                <div class="avatar-initials bg-accent text-white rounded-circle d-flex align-items-center justify-content-center" style="width: 60px; height: 60px;">
+                                    ST
+                                </div>
+                            </div>
+                            <div>
+                                <h5 class="fw-bold mb-1">Equipo SalvonixTech</h5>
+                                <p class="text-muted mb-0 lang-es">
+                                    Especialistas en desarrollo web y móvil con sede en Barcelona.
+                                </p>
+                                <p class="text-muted mb-0 lang-en">
+                                    Web and mobile development specialists based in Barcelona.
+                                </p>
+                            </div>
+                        </div>
+                    </article>
+                    
+                    <!-- Share Buttons -->
+                    <div class="d-flex align-items-center justify-content-between mt-5 pt-4 border-top">
+                        <div>
+                            <span class="fw-semibold me-3 lang-es">Compartir:</span>
+                            <span class="fw-semibold me-3 lang-en">Share:</span>
+                            <a href="#" class="text-dark me-3" aria-label="Share on Twitter"><i class="bi bi-twitter fs-5"></i></a>
+                            <a href="#" class="text-dark me-3" aria-label="Share on LinkedIn"><i class="bi bi-linkedin fs-5"></i></a>
+                            <a href="#" class="text-dark" aria-label="Share on Facebook"><i class="bi bi-facebook fs-5"></i></a>
+                        </div>
+                        
+                        <a href="/blog" class="btn btn-outline-dark luxury-btn lang-es">
+                            <i class="bi bi-arrow-left me-2"></i> Volver al Blog
+                        </a>
+                        <a href="/blog" class="btn btn-outline-dark luxury-btn lang-en">
+                            <i class="bi bi-arrow-left me-2"></i> Back to Blog
+                        </a>
+                    </div>
+                    
+                    <!-- Related Posts -->
+                    <div class="mt-5 pt-5 border-top">
+                        <h3 class="h4 fw-bold mb-4 lang-es">Artículos Relacionados</h3>
+                        <h3 class="h4 fw-bold mb-4 lang-en">Related Articles</h3>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Tendencias Desarrollo Web 2024" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Desarrollo Web</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 15 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 15, 2024</div>
+                                        <h5 class="card-title lang-es">Tendencias en Desarrollo Web para 2024</h5>
+                                        <h5 class="card-title lang-en">Web Development Trends for 2024</h5>
+                                        <a href="blog/tendencias-desarrollo-web-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/web-development-trends-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="React Native vs Flutter" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Apps Móviles</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 8 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 8, 2024</div>
+                                        <h5 class="card-title lang-es">React Native vs Flutter: ¿Cuál Elegir?</h5>
+                                        <h5 class="card-title lang-en">React Native vs Flutter: Which to Choose?</h5>
+                                        <a href="blog/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Table of Contents -->
+                        <div class="table-of-contents mb-4">
+                            <h5 class="fw-bold mb-3 lang-es">En este artículo</h5>
+                            <h5 class="fw-bold mb-3 lang-en">In this article</h5>
+                            <ul class="list-unstyled">
+                                <li><a href="#estructura-proyecto" class="lang-es">Estructura de Proyecto</a><a href="#project-structure" class="lang-en">Project Structure</a></li>
+                                <li><a href="#componentes-funcionales" class="lang-es">Componentes Funcionales</a><a href="#functional-components" class="lang-en">Functional Components</a></li>
+                                <li><a href="#gestion-estado" class="lang-es">Gestión de Estado</a><a href="#state-management" class="lang-en">State Management</a></li>
+                                <li><a href="#rendimiento" class="lang-es">Optimización de Rendimiento</a><a href="#performance" class="lang-en">Performance Optimization</a></li>
+                                <li><a href="#testing" class="lang-es">Testing</a><a href="#testing" class="lang-en">Testing</a></li>
+                            </ul>
+                        </div>
+                        
+                        <!-- Newsletter Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body text-center">
+                                <i class="bi bi-envelope-open text-accent fs-1 mb-3"></i>
+                                <h5 class="card-title lang-es">Suscríbete al Blog</h5>
+                                <h5 class="card-title lang-en">Subscribe to Blog</h5>
+                                <p class="card-text text-muted lang-es">
+                                    Recibe los últimos artículos sobre desarrollo web y móvil.
+                                </p>
+                                <p class="card-text text-muted lang-en">
+                                    Get the latest articles on web and mobile development.
+                                </p>
+                                <form class="d-grid gap-2">
+                                    <input type="email" class="form-control" placeholder="Tu correo electrónico" required>
+                                    <button type="submit" class="btn btn-dark luxury-btn lang-es">Suscribirse</button>
+                                    <button type="submit" class="btn btn-dark luxury-btn lang-en">Subscribe</button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <!-- Author Info -->
+                        <div class="card border-0 shadow-sm luxury-card">
+                            <div class="card-body text-center">
+                                <div class="avatar-lg mx-auto mb-3">
+                                    <div class="avatar-initials bg-accent text-white rounded-circle d-flex align-items-center justify-content-center mx-auto" style="width: 80px; height: 80px;">
+                                        ST
+                                    </div>
+                                </div>
+                                <h5 class="card-title">Equipo SalvonixTech</h5>
+                                <p class="card-text text-muted lang-es">
+                                    Especialistas en desarrollo web y móvil con sede en Barcelona. 
+                                    Creamos soluciones digitales innovadoras para empresas.
+                                </p>
+                                <p class="card-text text-muted lang-en">
+                                    Web and mobile development specialists based in Barcelona. 
+                                    We create innovative digital solutions for businesses.
+                                </p>
+                                <a href="/about" class="btn btn-outline-dark btn-sm luxury-btn lang-es">
+                                    Conoce más
+                                </a>
+                                <a href="/about" class="btn btn-outline-dark btn-sm luxury-btn lang-en">
+                                    Learn more
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+       <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 81  </p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 81 </p>
+                                <p class="mb-0 text-light">08904 L'Hospitalet de Llobregat, Barcelona, España</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34631244993" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34631244993" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

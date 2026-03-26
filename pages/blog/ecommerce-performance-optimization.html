@@ -1,0 +1,1523 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/BlogPosting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Optimización de Rendimiento para E-commerce: Guía Completa 2024 | SalvonixTech</title>
+    <meta name="description" content="Estrategias avanzadas para mejorar la velocidad, experiencia de usuario y conversiones en tiendas online. Técnicas probadas para maximizar el rendimiento de e-commerce.">
+    <meta name="keywords" content="optimización e-commerce, rendimiento tienda online, velocidad web, conversiones, core web vitals, SEO técnico">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog/ecommerce-performance-optimization">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog/ecommerce-performance-optimization">
+    <meta property="og:title" content="Optimización de Rendimiento para E-commerce: Guía Completa 2024 | SalvonixTech">
+    <meta property="og:description" content="Estrategias avanzadas para mejorar la velocidad, experiencia de usuario y conversiones en tiendas online.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog/ecommerce-performance-optimization">
+    <meta property="twitter:title" content="Optimización de Rendimiento para E-commerce: Guía Completa 2024 | SalvonixTech">
+    <meta property="twitter:description" content="Estrategias avanzadas para mejorar la velocidad, experiencia de usuario y conversiones en tiendas online.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="ES-CT">
+    <meta name="geo.placename" content="Barcelona">
+    <meta name="geo.position" content="41.3851;2.1734">
+    <meta name="ICBM" content="41.3851, 2.1734">
+    <meta name="language" content="es-ES">
+    <meta name="rating" content="general">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="copyright" content="Copyright 2025 SalvonixTech">
+    <meta name="company" content="SalvonixTech">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Optimización de Rendimiento para E-commerce: Guía Completa 2024",
+      "description": "Estrategias avanzadas para mejorar la velocidad, experiencia de usuario y conversiones en tiendas online. Técnicas probadas para maximizar el rendimiento de e-commerce.",
+      "datePublished": "2024-02-15",
+      "dateModified": "2024-02-15",
+      "author": {
+        "@type": "Person",
+        "name": "Equipo SalvonixTech"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog/ecommerce-performance-optimization"
+      },
+      "url": "https://www.salvonixtech.net/blog/ecommerce-performance-optimization",
+      "image": "https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "keywords": "optimización e-commerce, rendimiento tienda online, velocidad web, conversiones, core web vitals, SEO técnico",
+      "articleSection": "E-commerce",
+      "articleBody": "En este artículo exploramos estrategias avanzadas para optimizar el rendimiento de tiendas online, mejorando la velocidad, experiencia de usuario y conversiones mediante técnicas probadas de optimización."
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="https://www.salvonixtech.net/blog/ecommerce-performance-optimization" />
+    <link rel="alternate" hreflang="en" href="https://www.salvonixtech.net/en/blog/ecommerce-performance-optimization" />
+    <link rel="alternate" hreflang="x-default" href="https://www.salvonixtech.net/blog/ecommerce-performance-optimization" />
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+ <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/services" itemprop="url">
+                                <span class="lang-es">Services</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Hero Section -->
+    <section class="article-hero-section luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-10 mx-auto">
+                    <div class="article-meta mb-4">
+                        <span class="badge bg-light text-dark mb-2">E-commerce</span>
+                        <div class="blog-date text-light">
+                            <i class="bi bi-calendar me-1"></i> 
+                            <span class="lang-es">15 Febrero, 2024</span>
+                            <span class="lang-en">February 15, 2024</span>
+                        </div>
+                    </div>
+                    
+                    <h1 class="display-4 fw-bold mb-4 animate__animated animate__fadeInUp" itemprop="headline">
+                        <span class="lang-es">Optimización de Rendimiento para E-commerce: Guía Completa 2024</span>
+                        <span class="lang-en">E-commerce Performance Optimization: Complete Guide 2024</span>
+                    </h1>
+                    
+                    <p class="lead mb-4 animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        <span class="lang-es">
+                            Estrategias avanzadas para mejorar la velocidad y experiencia de usuario en tiendas online, aumentando conversiones y reduciendo tasas de rebote.
+                        </span>
+                        <span class="lang-en">
+                            Advanced strategies to improve speed and user experience in online stores, increasing conversions and reducing bounce rates.
+                        </span>
+                    </p>
+                    
+                    <div class="d-flex align-items-center animate__animated animate__fadeInUp animate__delay-2s">
+                        <div class="author-avatar me-3">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80" 
+                                 alt="Equipo SalvonixTech" class="rounded-circle" width="50" height="50">
+                        </div>
+                        <div>
+                            <p class="mb-0 fw-bold">Equipo SalvonixTech</p>
+                            <p class="mb-0 text-light small">
+                                <span class="lang-es">Especialistas en E-commerce</span>
+                                <span class="lang-en">E-commerce Specialists</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <article class="blog-article" itemscope itemtype="https://schema.org/Article">
+                        <!-- Article Image -->
+                        <div class="article-image mb-5">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                 alt="Optimización E-commerce" class="img-fluid rounded shadow" itemprop="image">
+                        </div>
+                        
+                        <!-- Article Intro -->
+                        <div class="article-intro mb-5">
+                            <p class="lead">
+                                <span class="lang-es">
+                                    En el competitivo mundo del comercio electrónico, cada segundo cuenta. Un retraso de apenas 
+                                    <strong>100 milisegundos</strong> en el tiempo de carga puede reducir las conversiones en un 
+                                    <strong>7%</strong>. En esta guía completa, exploraremos estrategias avanzadas para optimizar 
+                                    el rendimiento de tu tienda online, mejorando la experiencia de usuario y maximizando tus ventas.
+                                </span>
+                                <span class="lang-en">
+                                    In the competitive world of e-commerce, every second counts. A delay of just 
+                                    <strong>100 milliseconds</strong> in loading time can reduce conversions by 
+                                    <strong>7%</strong>. In this comprehensive guide, we'll explore advanced strategies to optimize 
+                                    your online store's performance, improving user experience and maximizing your sales.
+                                </span>
+                            </p>
+                        </div>
+                        
+                        <!-- Table of Contents -->
+                        <div class="toc-card card border-0 shadow-sm mb-5 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <span class="lang-es">Contenido del Artículo</span>
+                                    <span class="lang-en">Article Contents</span>
+                                </h5>
+                                <ol class="mb-0">
+                                    <li><a href="#importancia" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Importancia del Rendimiento en E-commerce</span>
+                                        <span class="lang-en">Importance of Performance in E-commerce</span>
+                                    </a></li>
+                                    <li><a href="#metricas" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Métricas Clave a Monitorizar</span>
+                                        <span class="lang-en">Key Metrics to Monitor</span>
+                                    </a></li>
+                                    <li><a href="#frontend" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Optimización Frontend</span>
+                                        <span class="lang-en">Frontend Optimization</span>
+                                    </a></li>
+                                    <li><a href="#backend" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Optimización Backend</span>
+                                        <span class="lang-en">Backend Optimization</span>
+                                    </a></li>
+                                    <li><a href="#imagenes" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Optimización de Imágenes</span>
+                                        <span class="lang-en">Image Optimization</span>
+                                    </a></li>
+                                    <li><a href="#herramientas" class="text-decoration-none luxury-link">
+                                        <span class="lang-es">Herramientas y Técnicas Avanzadas</span>
+                                        <span class="lang-en">Advanced Tools and Techniques</span>
+                                    </a></li>
+                                </ol>
+                            </div>
+                        </div>
+                        
+                        <!-- Article Content -->
+                        <div class="article-content" itemprop="articleBody">
+                            <!-- Section 1 -->
+                            <section id="importancia" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">1. Importancia del Rendimiento en E-commerce</span>
+                                    <span class="lang-en">1. Importance of Performance in E-commerce</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        El rendimiento de un sitio de e-commerce no es solo una cuestión técnica, sino un factor 
+                                        crítico que impacta directamente en los resultados del negocio. Veamos por qué es tan importante:
+                                    </span>
+                                    <span class="lang-en">
+                                        The performance of an e-commerce site is not just a technical issue, but a critical factor 
+                                        that directly impacts business results. Let's see why it's so important:
+                                    </span>
+                                </p>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-md-6 mb-4">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body text-center">
+                                                <div class="mb-3">
+                                                    <i class="fas fa-shopping-cart text-primary fa-3x"></i>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Impacto en Conversiones</span>
+                                                    <span class="lang-en">Impact on Conversions</span>
+                                                </h5>
+                                                <p class="card-text">
+                                                    <span class="lang-es">
+                                                        Un sitio que carga en 1 segundo tiene una tasa de conversión 
+                                                        <strong>2.5 veces mayor</strong> que uno que carga en 5 segundos.
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        A site that loads in 1 second has a conversion rate 
+                                                        <strong>2.5 times higher</strong> than one that loads in 5 seconds.
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-4">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body text-center">
+                                                <div class="mb-3">
+                                                    <i class="fas fa-users text-info fa-3x"></i>
+                                                </div>
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Experiencia de Usuario</span>
+                                                    <span class="lang-en">User Experience</span>
+                                                </h5>
+                                                <p class="card-text">
+                                                    <span class="lang-es">
+                                                        El <strong>53%</strong> de los usuarios móviles abandonan sitios que 
+                                                        tardan más de 3 segundos en cargar.
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        <strong>53%</strong> of mobile users abandon sites that take more 
+                                                        than 3 seconds to load.
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="alert alert-warning" role="alert">
+                                    <h5 class="alert-heading">
+                                        <span class="lang-es">Dato Importante</span>
+                                        <span class="lang-en">Important Fact</span>
+                                    </h5>
+                                    <p class="mb-0">
+                                        <span class="lang-es">
+                                            Amazon calculó que un retraso de 1 segundo en el tiempo de carga les costaría 
+                                            <strong>1.6 billones de dólares</strong> en ventas perdidas al año.
+                                        </span>
+                                        <span class="lang-en">
+                                            Amazon calculated that a 1-second delay in loading time would cost them 
+                                            <strong>$1.6 billion</strong> in lost sales per year.
+                                        </span>
+                                    </p>
+                                </div>
+                            </section>
+                            
+                            <!-- Section 2 -->
+                            <section id="metricas" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">2. Métricas Clave a Monitorizar</span>
+                                    <span class="lang-en">2. Key Metrics to Monitor</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        Para optimizar efectivamente el rendimiento de tu e-commerce, es crucial entender 
+                                        y monitorizar las métricas correctas. Google's Core Web Vitals son el punto de partida:
+                                    </span>
+                                    <span class="lang-en">
+                                        To effectively optimize your e-commerce performance, it's crucial to understand 
+                                        and monitor the right metrics. Google's Core Web Vitals are the starting point:
+                                    </span>
+                                </p>
+                                
+                                <div class="table-responsive mb-4">
+                                    <table class="table table-bordered">
+                                        <thead class="table-light">
+                                            <tr>
+                                                <th>
+                                                    <span class="lang-es">Métrica</span>
+                                                    <span class="lang-en">Metric</span>
+                                                </th>
+                                                <th>
+                                                    <span class="lang-es">Descripción</span>
+                                                    <span class="lang-en">Description</span>
+                                                </th>
+                                                <th>
+                                                    <span class="lang-es">Objetivo Ideal</span>
+                                                    <span class="lang-en">Ideal Target</span>
+                                                </th>
+                                            </tr>
+                                        </thead>
+                                        <tbody>
+                                            <tr>
+                                                <td><strong>LCP</strong><br>(Largest Contentful Paint)</td>
+                                                <td>
+                                                    <span class="lang-es">
+                                                        Tiempo que tarda en cargar el elemento más grande visible en la pantalla
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Time it takes for the largest visible element on screen to load
+                                                    </span>
+                                                </td>
+                                                <td>&lt; 2.5 segundos</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>FID</strong><br>(First Input Delay)</td>
+                                                <td>
+                                                    <span class="lang-es">
+                                                        Tiempo desde que el usuario interactúa hasta que el navegador responde
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Time from when a user interacts to when the browser responds
+                                                    </span>
+                                                </td>
+                                                <td>&lt; 100 milisegundos</td>
+                                            </tr>
+                                            <tr>
+                                                <td><strong>CLS</strong><br>(Cumulative Layout Shift)</td>
+                                                <td>
+                                                    <span class="lang-es">
+                                                        Medida de la estabilidad visual durante la carga de la página
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Measure of visual stability during page loading
+                                                    </span>
+                                                </td>
+                                                <td>&lt; 0.1</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                
+                                <h4 class="mb-3">
+                                    <span class="lang-es">Métricas de Negocio Específicas para E-commerce</span>
+                                    <span class="lang-en">Business-Specific Metrics for E-commerce</span>
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Tiempo hasta Primera Interacción</span>
+                                                    <span class="lang-en">Time to First Interaction</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Cuánto tarda un usuario en poder hacer clic en un producto o categoría
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        How long it takes a user to be able to click on a product or category
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Velocidad de Búsqueda</span>
+                                                    <span class="lang-en">Search Speed</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Tiempo de respuesta del motor de búsqueda interno de productos
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Response time of the internal product search engine
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Tiempo de Carga del Carrito</span>
+                                                    <span class="lang-en">Cart Loading Time</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Velocidad con la que se carga y actualiza la página del carrito
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Speed at which the cart page loads and updates
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Checkout Performance</span>
+                                                    <span class="lang-en">Checkout Performance</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Rendimiento durante el proceso de pago (más crítico para conversiones)
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Performance during the payment process (most critical for conversions)
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            
+                            <!-- Section 3 -->
+                            <section id="frontend" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">3. Optimización Frontend para E-commerce</span>
+                                    <span class="lang-en">3. Frontend Optimization for E-commerce</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        La optimización frontend es crucial para proporcionar una experiencia de usuario rápida 
+                                        y responsive. Estas son las estrategias más efectivas:
+                                    </span>
+                                    <span class="lang-en">
+                                        Frontend optimization is crucial to provide a fast and responsive user experience. 
+                                        These are the most effective strategies:
+                                    </span>
+                                </p>
+                                
+                                <h4 class="mb-3">
+                                    <span class="lang-es">Minificación y Compresión</span>
+                                    <span class="lang-en">Minification and Compression</span>
+                                </h4>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">CSS/JS Minificación</span>
+                                                    <span class="lang-en">CSS/JS Minification</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Eliminar espacios en blanco, comentarios y código innecesario
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Remove whitespace, comments and unnecessary code
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Reducciones de hasta <strong>60%</strong> en tamaño de archivo
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Reductions of up to <strong>60%</strong> in file size
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Herramientas: UglifyJS, Terser, CSSNano
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Tools: UglifyJS, Terser, CSSNano
+                                                        </span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Compresión Gzip/Brotli</span>
+                                                    <span class="lang-en">Gzip/Brotli Compression</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Comprimir recursos antes del envío al navegador
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Compress resources before sending to browser
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Brotli ofrece <strong>20-25%</strong> mejor compresión que Gzip
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Brotli offers <strong>20-25%</strong> better compression than Gzip
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Configurar en servidor web (Apache, Nginx)
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Configure on web server (Apache, Nginx)
+                                                        </span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4 class="mb-3">
+                                    <span class="lang-es">Optimización de Carga de Recursos</span>
+                                    <span class="lang-en">Resource Loading Optimization</span>
+                                </h4>
+                                
+                                <div class="row">
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Lazy Loading de Imágenes</span>
+                                                    <span class="lang-en">Image Lazy Loading</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Cargar imágenes solo cuando son visibles en el viewport
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Load images only when they are visible in the viewport
+                                                    </span>
+                                                </p>
+                                                <code class="small">&lt;img loading="lazy" src="producto.jpg"&gt;</code>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Critical CSS</span>
+                                                    <span class="lang-en">Critical CSS</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Extraer y cargar inline el CSS necesario para el contenido visible
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Extract and load inline the CSS needed for visible content
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Code Splitting</span>
+                                                    <span class="lang-en">Code Splitting</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Dividir JavaScript en chunks y cargar solo lo necesario
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Split JavaScript into chunks and load only what's needed
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Preload/Preconnect</span>
+                                                    <span class="lang-en">Preload/Preconnect</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Anticipar recursos críticos y conexiones a dominios externos
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Anticipate critical resources and connections to external domains
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            
+                            <!-- Section 4 -->
+                            <section id="backend" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">4. Optimización Backend y Servidor</span>
+                                    <span class="lang-en">4. Backend and Server Optimization</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        Un backend optimizado es fundamental para manejar el tráfico de e-commerce y 
+                                        procesar transacciones de manera eficiente:
+                                    </span>
+                                    <span class="lang-en">
+                                        An optimized backend is essential to handle e-commerce traffic and 
+                                        process transactions efficiently:
+                                    </span>
+                                </p>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Caching Estratégico</span>
+                                                    <span class="lang-en">Strategic Caching</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>CDN</strong> para recursos estáticos (imágenes, CSS, JS)
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>CDN</strong> for static resources (images, CSS, JS)
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Cache de Página Completa</strong> para páginas de catálogo
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Full Page Cache</strong> for catalog pages
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Cache de Fragmentos</strong> para elementos dinámicos
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Fragment Cache</strong> for dynamic elements
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Redis/Memcached</strong> para cache de base de datos
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Redis/Memcached</strong> for database cache
+                                                        </span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Optimización de Base de Datos</span>
+                                                    <span class="lang-en">Database Optimization</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Índices estratégicos en tablas de productos y pedidos
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Strategic indexes on product and order tables
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Normalización adecuada para reducir redundancia
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Proper normalization to reduce redundancy
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Query optimization y uso de EXPLAIN
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Query optimization and use of EXPLAIN
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            Connection pooling para manejar picos de tráfico
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            Connection pooling to handle traffic spikes
+                                                        </span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="alert alert-info" role="alert">
+                                    <h5 class="alert-heading">
+                                        <span class="lang-es">Estrategia de Caching para E-commerce</span>
+                                        <span class="lang-en">Caching Strategy for E-commerce</span>
+                                    </h5>
+                                    <p class="mb-0">
+                                        <span class="lang-es">
+                                            Implementa una estrategia de cache por capas: CDN para recursos estáticos, 
+                                            Varnish para páginas de catálogo, Redis para datos de sesión, y cache a nivel 
+                                            de aplicación para elementos dinámicos como disponibilidad de stock.
+                                        </span>
+                                        <span class="lang-en">
+                                            Implement a layered caching strategy: CDN for static resources, 
+                                            Varnish for catalog pages, Redis for session data, and application-level 
+                                            cache for dynamic elements like stock availability.
+                                        </span>
+                                    </p>
+                                </div>
+                            </section>
+                            
+                            <!-- Section 5 -->
+                            <section id="imagenes" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">5. Optimización de Imágenes para E-commerce</span>
+                                    <span class="lang-en">5. Image Optimization for E-commerce</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        Las imágenes representan típicamente el <strong>60-70%</strong> del peso total de 
+                                        una página de e-commerce. Una optimización efectiva puede reducir significativamente 
+                                        los tiempos de carga:
+                                    </span>
+                                    <span class="lang-en">
+                                        Images typically represent <strong>60-70%</strong> of the total weight of 
+                                        an e-commerce page. Effective optimization can significantly reduce loading times:
+                                    </span>
+                                </p>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm text-center">
+                                            <div class="card-body">
+                                                <div class="mb-3">
+                                                    <i class="fas fa-compress-alt text-primary fa-2x"></i>
+                                                </div>
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Compresión Avanzada</span>
+                                                    <span class="lang-en">Advanced Compression</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Usar formatos modernos como WebP y AVIF que ofrecen mejor compresión
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Use modern formats like WebP and AVIF that offer better compression
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm text-center">
+                                            <div class="card-body">
+                                                <div class="mb-3">
+                                                    <i class="fas fa-mobile-alt text-info fa-2x"></i>
+                                                </div>
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Responsive Images</span>
+                                                    <span class="lang-en">Responsive Images</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Servir diferentes tamaños según el dispositivo con srcset
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Serve different sizes based on device with srcset
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-4 mb-3">
+                                        <div class="card h-100 border-0 shadow-sm text-center">
+                                            <div class="card-body">
+                                                <div class="mb-3">
+                                                    <i class="fas fa-rocket text-success fa-2x"></i>
+                                                </div>
+                                                <h6 class="card-title">
+                                                    <span class="lang-es">Lazy Loading Inteligente</span>
+                                                    <span class="lang-en">Smart Lazy Loading</span>
+                                                </h6>
+                                                <p class="card-text small">
+                                                    <span class="lang-es">
+                                                        Cargar imágenes de productos cercanos al viewport primero
+                                                    </span>
+                                                    <span class="lang-en">
+                                                        Load product images near the viewport first
+                                                    </span>
+                                                </p>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <h4 class="mb-3">
+                                    <span class="lang-es">Implementación Práctica</span>
+                                    <span class="lang-en">Practical Implementation</span>
+                                </h4>
+                                
+                                <div class="code-block bg-light p-3 rounded mb-4">
+                                    <pre><code>&lt;picture&gt;
+  &lt;source srcset="producto.avif" type="image/avif"&gt;
+  &lt;source srcset="producto.webp" type="image/webp"&gt;
+  &lt;img src="producto.jpg" 
+       alt="Nombre del Producto"
+       loading="lazy"
+       width="800" 
+       height="600"&gt;
+&lt;/picture&gt;</code></pre>
+                                </div>
+                                
+                                <div class="alert alert-success" role="alert">
+                                    <h5 class="alert-heading">
+                                        <span class="lang-es">Resultados Esperados</span>
+                                        <span class="lang-en">Expected Results</span>
+                                    </h5>
+                                    <p class="mb-0">
+                                        <span class="lang-es">
+                                            Una optimización adecuada de imágenes puede reducir el tamaño total de la página 
+                                            en un <strong>40-60%</strong> y mejorar el LCP en <strong>2-3 segundos</strong>.
+                                        </span>
+                                        <span class="lang-en">
+                                            Proper image optimization can reduce total page size by 
+                                            <strong>40-60%</strong> and improve LCP by <strong>2-3 seconds</strong>.
+                                        </span>
+                                    </p>
+                                </div>
+                            </section>
+                            
+                            <!-- Section 6 -->
+                            <section id="herramientas" class="mb-5">
+                                <h2 class="h3 fw-bold mb-4 luxury-heading">
+                                    <span class="lang-es">6. Herramientas y Técnicas Avanzadas</span>
+                                    <span class="lang-en">6. Advanced Tools and Techniques</span>
+                                </h2>
+                                
+                                <p>
+                                    <span class="lang-es">
+                                        Utiliza estas herramientas y técnicas para medir, analizar y optimizar continuamente 
+                                        el rendimiento de tu e-commerce:
+                                    </span>
+                                    <span class="lang-en">
+                                        Use these tools and techniques to continuously measure, analyze and optimize 
+                                        your e-commerce performance:
+                                    </span>
+                                </p>
+                                
+                                <div class="row mb-4">
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Herramientas de Medición</span>
+                                                    <span class="lang-en">Measurement Tools</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <strong>Google PageSpeed Insights</strong> - Análisis Core Web Vitals
+                                                    </li>
+                                                    <li>
+                                                        <strong>GTmetrix</strong> - Métricas detalladas y recomendaciones
+                                                    </li>
+                                                    <li>
+                                                        <strong>WebPageTest</strong> - Testing avanzado desde múltiples ubicaciones
+                                                    </li>
+                                                    <li>
+                                                        <strong>Lighthouse CI</strong> - Integración continua de métricas de performance
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <div class="card h-100 border-0 shadow-sm">
+                                            <div class="card-body">
+                                                <h5 class="card-title">
+                                                    <span class="lang-es">Técnicas Avanzadas</span>
+                                                    <span class="lang-en">Advanced Techniques</span>
+                                                </h5>
+                                                <ul>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Edge Computing</strong> - Procesamiento cerca del usuario
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Edge Computing</strong> - Processing close to the user
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Progressive Web App (PWA)</strong> - Experiencia app-like
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Progressive Web App (PWA)</strong> - App-like experience
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>AMP para E-commerce</strong> - Páginas ultrarrápidas
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>AMP for E-commerce</strong> - Ultra-fast pages
+                                                        </span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">
+                                                            <strong>Service Workers</strong> - Caching inteligente offline
+                                                        </span>
+                                                        <span class="lang-en">
+                                                            <strong>Service Workers</strong> - Smart offline caching
+                                                        </span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <div class="card border-0 shadow-sm luxury-card">
+                                    <div class="card-body">
+                                        <h5 class="card-title">
+                                            <span class="lang-es">Plan de Implementación por Fases</span>
+                                            <span class="lang-en">Phased Implementation Plan</span>
+                                        </h5>
+                                        <div class="row">
+                                            <div class="col-md-4">
+                                                <h6>
+                                                    <span class="lang-es">Fase 1: Crítico (1-2 semanas)</span>
+                                                    <span class="lang-en">Phase 1: Critical (1-2 weeks)</span>
+                                                </h6>
+                                                <ul class="small">
+                                                    <li>
+                                                        <span class="lang-es">Optimización de imágenes</span>
+                                                        <span class="lang-en">Image optimization</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Habilitar compresión</span>
+                                                        <span class="lang-en">Enable compression</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Configurar CDN básico</span>
+                                                        <span class="lang-en">Configure basic CDN</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <h6>
+                                                    <span class="lang-es">Fase 2: Importante (3-4 semanas)</span>
+                                                    <span class="lang-en">Phase 2: Important (3-4 weeks)</span>
+                                                </h6>
+                                                <ul class="small">
+                                                    <li>
+                                                        <span class="lang-es">Implementar caching</span>
+                                                        <span class="lang-en">Implement caching</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Code splitting</span>
+                                                        <span class="lang-en">Code splitting</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Lazy loading</span>
+                                                        <span class="lang-en">Lazy loading</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                            <div class="col-md-4">
+                                                <h6>
+                                                    <span class="lang-es">Fase 3: Avanzado (5-8 semanas)</span>
+                                                    <span class="lang-en">Phase 3: Advanced (5-8 weeks)</span>
+                                                </h6>
+                                                <ul class="small">
+                                                    <li>
+                                                        <span class="lang-es">PWA/AMP</span>
+                                                        <span class="lang-en">PWA/AMP</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Edge computing</span>
+                                                        <span class="lang-en">Edge computing</span>
+                                                    </li>
+                                                    <li>
+                                                        <span class="lang-es">Optimización avanzada de DB</span>
+                                                        <span class="lang-en">Advanced DB optimization</span>
+                                                    </li>
+                                                </ul>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </section>
+                            
+                            <!-- Conclusion -->
+                            <div class="conclusion mt-5 p-4 bg-light rounded">
+                                <h3 class="h4 fw-bold mb-3">
+                                    <span class="lang-es">Conclusión</span>
+                                    <span class="lang-en">Conclusion</span>
+                                </h3>
+                                <p>
+                                    <span class="lang-es">
+                                        La optimización del rendimiento en e-commerce no es un proyecto único, sino un proceso 
+                                        continuo de medición, análisis y mejora. Comienza con las optimizaciones que ofrecen 
+                                        el mayor impacto (imágenes, caching, compresión) y luego avanza hacia técnicas más 
+                                        avanzadas. Recuerda que cada milisegundo cuenta cuando se trata de conversiones y 
+                                        experiencia de usuario.
+                                    </span>
+                                    <span class="lang-en">
+                                        E-commerce performance optimization is not a one-time project, but a continuous 
+                                        process of measurement, analysis and improvement. Start with the optimizations that 
+                                        offer the greatest impact (images, caching, compression) and then move on to more 
+                                        advanced techniques. Remember that every millisecond counts when it comes to 
+                                        conversions and user experience.
+                                    </span>
+                                </p>
+                            </div>
+                            
+                            <!-- Article Footer -->
+                            <footer class="article-footer mt-5 pt-4 border-top">
+                                <div class="d-flex justify-content-between align-items-center flex-wrap">
+                                    <div class="article-tags mb-3">
+                                        <span class="fw-bold me-2">
+                                            <span class="lang-es">Etiquetas:</span>
+                                            <span class="lang-en">Tags:</span>
+                                        </span>
+                                        <a href="#" class="btn btn-sm btn-outline-dark me-2 mb-2">E-commerce</a>
+                                        <a href="#" class="btn btn-sm btn-outline-dark me-2 mb-2">Optimización</a>
+                                        <a href="#" class="btn btn-sm btn-outline-dark me-2 mb-2">Rendimiento</a>
+                                        <a href="#" class="btn btn-sm btn-outline-dark me-2 mb-2">Core Web Vitals</a>
+                                        <a href="#" class="btn btn-sm btn-outline-dark me-2 mb-2">Velocidad</a>
+                                    </div>
+                                    
+                                    <div class="article-share mb-3">
+                                        <span class="fw-bold me-2">
+                                            <span class="lang-es">Compartir:</span>
+                                            <span class="lang-en">Share:</span>
+                                        </span>
+                                        <a href="#" class="btn btn-sm btn-outline-primary me-1" aria-label="Share on Twitter">
+                                            <i class="bi bi-twitter"></i>
+                                        </a>
+                                        <a href="#" class="btn btn-sm btn-outline-primary me-1" aria-label="Share on LinkedIn">
+                                            <i class="bi bi-linkedin"></i>
+                                        </a>
+                                        <a href="#" class="btn btn-sm btn-outline-primary" aria-label="Share on Facebook">
+                                            <i class="bi bi-facebook"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </footer>
+                        </div>
+                    </article>
+                    
+                    <!-- Related Articles -->
+                    <div class="related-articles mt-5">
+                        <h3 class="h4 fw-bold mb-4 luxury-heading">
+                            <span class="lang-es">Artículos Relacionados</span>
+                            <span class="lang-en">Related Articles</span>
+                        </h3>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="SEO Técnico" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">SEO</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title lang-es">Guía Completa de SEO Técnico para 2024</h5>
+                                        <h5 class="card-title lang-en">Complete Technical SEO Guide for 2024</h5>
+                                        <a href="blog/guia-seo-tecnico-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Progressive Web Apps" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">PWA</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title lang-es">Progressive Web Apps: El Futuro del Desarrollo Web</h5>
+                                        <h5 class="card-title lang-en">Progressive Web Apps: The Future of Web Development</h5>
+                                        <a href="blog/progressive-web-apps" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/progressive-web-apps" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Author Bio -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body text-center">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=200&q=80" 
+                                     alt="Equipo SalvonixTech" class="rounded-circle mb-3" width="100" height="100">
+                                <h5 class="card-title">Equipo SalvonixTech</h5>
+                                <p class="card-text text-muted">
+                                    <span class="lang-es">
+                                        Especialistas en desarrollo web y e-commerce con más de 8 años de experiencia 
+                                        optimizando tiendas online para empresas en Barcelona y worldwide.
+                                    </span>
+                                    <span class="lang-en">
+                                        Specialists in web and e-commerce development with over 8 years of experience 
+                                        optimizing online stores for companies in Barcelona and worldwide.
+                                    </span>
+                                </p>
+                                <a href="/about" class="btn btn-outline-dark btn-sm luxury-btn">
+                                    <span class="lang-es">Conoce al equipo</span>
+                                    <span class="lang-en">Meet the team</span>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Table of Contents Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">
+                                    <span class="lang-es">En este Artículo</span>
+                                    <span class="lang-en">In this Article</span>
+                                </h5>
+                                <div class="toc-widget">
+                                    <a href="#importancia" class="d-block py-2 text-decoration-none border-bottom luxury-link">
+                                        <span class="lang-es">Importancia</span>
+                                        <span class="lang-en">Importance</span>
+                                    </a>
+                                    <a href="#metricas" class="d-block py-2 text-decoration-none border-bottom luxury-link">
+                                        <span class="lang-es">Métricas</span>
+                                        <span class="lang-en">Metrics</span>
+                                    </a>
+                                    <a href="#frontend" class="d-block py-2 text-decoration-none border-bottom luxury-link">
+                                        <span class="lang-es">Frontend</span>
+                                        <span class="lang-en">Frontend</span>
+                                    </a>
+                                    <a href="#backend" class="d-block py-2 text-decoration-none border-bottom luxury-link">
+                                        <span class="lang-es">Backend</span>
+                                        <span class="lang-en">Backend</span>
+                                    </a>
+                                    <a href="#imagenes" class="d-block py-2 text-decoration-none border-bottom luxury-link">
+                                        <span class="lang-es">Imágenes</span>
+                                        <span class="lang-en">Images</span>
+                                    </a>
+                                    <a href="#herramientas" class="d-block py-2 text-decoration-none luxury-link">
+                                        <span class="lang-es">Herramientas</span>
+                                        <span class="lang-en">Tools</span>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- CTA Widget -->
+                        <div class="card border-0 shadow-sm luxury-card bg-accent text-white">
+                            <div class="card-body text-center">
+                                <h5 class="card-title mb-3">
+                                    <span class="lang-es">¿Necesitas Ayuda?</span>
+                                    <span class="lang-en">Need Help?</span>
+                                </h5>
+                                <p class="card-text small mb-3">
+                                    <span class="lang-es">
+                                        Nuestro equipo puede auditar y optimizar tu tienda online para maximizar conversiones.
+                                    </span>
+                                    <span class="lang-en">
+                                        Our team can audit and optimize your online store to maximize conversions.
+                                    </span>
+                                </p>
+                                <a href="/contact" class="btn btn-light btn-sm luxury-btn">
+                                    <span class="lang-es">Consulta Gratuita</span>
+                                    <span class="lang-en">Free Consultation</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">¿Listo para Optimizar tu E-commerce?</h2>
+                    <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Ready to Optimize Your E-commerce?</h2>
+                    
+                    <p class="lead mb-4 lang-es">
+                        En SalvonixTech especializamos en desarrollo y optimización de tiendas online de alto rendimiento. 
+                        Contáctanos para una auditoría gratuita de rendimiento.
+                    </p>
+                    <p class="lead mb-4 lang-en">
+                        At SalvonixTech we specialize in development and optimization of high-performance online stores. 
+                        Contact us for a free performance audit.
+                    </p>
+                    
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn">
+                            <span class="lang-es">Solicitar Auditoría</span>
+                            <span class="lang-en">Request Audit</span>
+                        </a>
+                        <a href="/services" class="btn btn-outline-dark btn-lg px-4 luxury-btn">
+                            <span class="lang-es">Ver Servicios E-commerce</span>
+                            <span class="lang-en">View E-commerce Services</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 81  </p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 81 </p>
+                                <p class="mb-0 text-light">08904 L'Hospitalet de Llobregat, Barcelona, España</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34631244993" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34631244993" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

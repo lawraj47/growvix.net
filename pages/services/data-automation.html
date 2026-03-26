@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/Service">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Web Scraping & Data Automation | Intelligent Data Pipelines | Salvonixtech</title>
+    <meta name="description" content="Transform data into actionable insights. We automate data collection and processing for analytics, pricing, research, and decision-making.">
+    <meta name="keywords" content="web scraping barcelona, data automation, data pipelines, power bi, tableau, scrapy, data extraction, data processing, business intelligence">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/data-automation">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="service">
+    <meta property="og:url" content="https://www.salvonixtech.net/data-automation">
+    <meta property="og:title" content="Web Scraping & Data Automation | Intelligent Data Pipelines | Salvonixtech">
+    <meta property="og:description" content="Transform data into actionable insights. We automate data collection and processing for analytics, pricing, research, and decision-making.">
+    <meta property="og:image" content="https://www.salvonixtech.net/assets/images/data-automation-og-image.jpg">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/data-automation">
+    <meta property="twitter:title" content="Web Scraping & Data Automation | Intelligent Data Pipelines | Salvonixtech">
+    <meta property="twitter:description" content="Transform data into actionable insights. We automate data collection and processing for analytics, pricing, research, and decision-making.">
+    <meta property="twitter:image" content="https://www.salvonixtech.net/assets/images/data-automation-twitter-image.jpg">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="ES-CT">
+    <meta name="geo.placename" content="Barcelona">
+    <meta name="geo.position" content="41.3851;2.1734">
+    <meta name="ICBM" content="41.3851, 2.1734">
+    <meta name="language" content="es-ES">
+    <meta name="rating" content="general">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="copyright" content="Copyright 2025 SalvonixTech">
+    <meta name="company" content="SalvonixTech">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "name": "Web Scraping & Data Automation",
+      "description": "Transform data into actionable insights. We automate data collection and processing for analytics, pricing, research, and decision-making.",
+      "provider": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Carrer Llobregat, 79/81",
+          "addressLocality": "Barcelona",
+          "addressRegion": "Catalonia",
+          "postalCode": "08028",
+          "addressCountry": "ES"
+        },
+        "telephone": "+34 667 756 999",
+        "email": "info@salvonixtech.net"
+      },
+      "areaServed": "Barcelona y toda España",
+      "serviceType": "Web Scraping & Data Automation",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Servicios de Web Scraping y Automatización de Datos",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Large-scale Web Scraping",
+              "description": "Extracción de datos a gran escala de múltiples fuentes web"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "API-based Data Automation",
+              "description": "Automatización de datos basada en APIs para integración perfecta"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Data Cleansing and Structuring",
+              "description": "Limpieza y estructuración de datos para análisis precisos"
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Dashboard Integration",
+              "description": "Integración con dashboards Power BI y Tableau"
+            }
+          }
+        ]
+      }
+    }
+    </script>
+    
+    <!-- FAQ Schema Markup for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is web scraping used for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Web scraping lets you automatically collect information from websites for research, pricing, competitor analysis, or data-driven insights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is web scraping legal?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — we follow all ethical and legal standards, ensuring compliance with site terms of service and data-protection regulations."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What formats can you deliver the data in?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We export data in JSON, CSV, or direct-to-database formats, and can integrate it with dashboards or APIs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you automate recurring data collection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We schedule recurring scraping jobs—daily, weekly, or monthly—so your datasets stay current automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you build custom dashboards?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. We visualize scraped data in real-time dashboards using Power BI, Tableau, or custom web interfaces."
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="https://www.salvonixtech.net/data-automation" />
+    <link rel="alternate" hreflang="en" href="https://www.salvonixtech.net/en/data-automation" />
+    <link rel="alternate" hreflang="x-default" href="https://www.salvonixtech.net/data-automation" />
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+  <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link active luxury-nav-link dropdown-toggle" href="/services" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="lang-es">Servicios</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li><a class="dropdown-item" href="/services"><i class="bi bi-grid-3x3-gap me-2"></i><span class="lang-es">Todos los Servicios</span><span class="lang-en">All Services</span></a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="/services/web-development"><i class="bi bi-code-slash me-2"></i><span class="lang-es">Desarrollo Web</span><span class="lang-en">Web Development</span></a></li>
+                                <li><a class="dropdown-item" href="/services/mobile-development"><i class="bi bi-phone me-2"></i><span class="lang-es">Apps Móviles</span><span class="lang-en">Mobile Apps</span></a></li>
+                                <li><a class="dropdown-item" href="/services/seo"><i class="bi bi-graph-up me-2"></i><span class="lang-es">SEO & Marketing</span><span class="lang-en">SEO & Marketing</span></a></li>
+                                <li><a class="dropdown-item" href="/services/data-automation"><i class="bi bi-robot me-2"></i><span class="lang-es">Automatización</span><span class="lang-en">Automation</span></a></li>
+                                <li><a class="dropdown-item" href="/services/cloud"><i class="bi bi-cloud me-2"></i><span class="lang-es">Cloud</span><span class="lang-en">Cloud</span></a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="/services/ecommerce"><i class="bi bi-cart me-2"></i><span class="lang-es">E-commerce</span><span class="lang-en">E-commerce</span></a></li>
+                                <li><a class="dropdown-item" href="/services/wordpress"><i class="bi bi-wordpress me-2"></i><span class="lang-es">WordPress</span><span class="lang-en">WordPress</span></a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-8">
+                      <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/" class="text-white-50">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/services" class="text-white-50">Services</a></li>
+                            <li class="breadcrumb-item active text-accent" aria-current="page">Data Automation</li>
+                        </ol>
+                    </nav>
+                    
+                    <h1 class="display-4 fw-bold mb-3 lang-es animate__animated animate__fadeInUp" itemprop="headline">Web Scraping y Automatización de Datos</h1>
+                    <h1 class="display-4 fw-bold mb-3 lang-en animate__animated animate__fadeInUp" itemprop="headline">Web Scraping & Data Automation</h1>
+                    
+                    <p class="lead mb-4 lang-es animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        Automatiza insights. Construimos pipelines de datos inteligentes y sistemas de scraping que entregan información precisa y en tiempo real para decisiones más inteligentes.
+                    </p>
+                    <p class="lead mb-4 lang-en animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        Automate insights. We build intelligent data pipelines and scraping systems that deliver accurate, real-time information for smarter decisions.
+                    </p>
+                    
+                    <div class="d-flex flex-wrap gap-3 animate__animated animate__fadeInUp animate__delay-2s">
+                        <a href="#services" class="btn btn-light btn-lg px-4 luxury-btn lang-es" itemprop="url">
+                            Ver Servicios <i class="bi bi-arrow-down ms-2"></i>
+                        </a>
+                        <a href="#services" class="btn btn-light btn-lg px-4 luxury-btn lang-en" itemprop="url">
+                            View Services <i class="bi bi-arrow-down ms-2"></i>
+                        </a>
+                        
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-4 luxury-btn lang-es" itemprop="url">
+                            <i class="bi bi-telephone me-2"></i>Contactar Ahora
+                        </a>
+                        <a href="#contact" class="btn btn-outline-light btn-lg px-4 luxury-btn lang-en" itemprop="url">
+                            <i class="bi bi-telephone me-2"></i>Contact Now
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3 col-6">
+                    <div class="stat-item animate-on-scroll">
+                        <div class="h1 text-dark fw-bold" data-count="50">0</div>
+                        <p class="text-muted lang-es">Proyectos de Datos</p>
+                        <p class="text-muted lang-en">Data Projects</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item animate-on-scroll">
+                        <div class="h1 text-dark fw-bold" data-count="1000000">0</div>
+                        <p class="text-muted lang-es">Registros Procesados</p>
+                        <p class="text-muted lang-en">Records Processed</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item animate-on-scroll">
+                        <div class="h1 text-dark fw-bold" data-count="2">0</div>
+                        <p class="text-muted lang-es">Años de Experiencia</p>
+                        <p class="text-muted lang-en">Years Experience</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6">
+                    <div class="stat-item animate-on-scroll">
+                        <div class="h1 text-dark fw-bold">99%</div>
+                        <p class="text-muted lang-es">Precisión de Datos</p>
+                        <p class="text-muted lang-en">Data Accuracy</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5" itemscope itemtype="https://schema.org/Service">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center" itemprop="name">Servicios de Automatización de Datos</h2>
+                <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center" itemprop="name">Data Automation Services</h2>
+                <p class="lead text-muted lang-es" itemprop="description">
+                    Transformamos datos en insights accionables con soluciones de scraping y automatización adaptadas a su negocio.
+                </p>
+                <p class="lead text-muted lang-en" itemprop="description">
+                    We transform data into actionable insights with scraping and automation solutions tailored to your business.
+                </p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Large-scale Web Scraping -->
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm service-card luxury-card animate-on-scroll" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="service-icon luxury-bg-primary text-white rounded-circle p-3 mb-4 d-inline-flex">
+                                <i class="fas fa-spider fs-2"></i>
+                            </div>
+                            <h3 class="h4 fw-bold lang-es" itemprop="name">Web Scraping a Gran Escala</h3>
+                            <h3 class="h4 fw-bold lang-en" itemprop="name">Large-scale Web Scraping</h3>
+                            <p class="text-muted lang-es" itemprop="description">
+                                Extraemos datos de múltiples fuentes web de manera eficiente y escalable, respetando las políticas de cada sitio y garantizando la calidad de los datos.
+                            </p>
+                            <p class="text-muted lang-en" itemprop="description">
+                                We extract data from multiple web sources efficiently and at scale, respecting site policies and ensuring data quality.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Scrapy</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Selenium</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- API-based Data Automation -->
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm service-card luxury-card animate-on-scroll" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="service-icon luxury-bg-primary text-white rounded-circle p-3 mb-4 d-inline-flex">
+                                <i class="fas fa-plug fs-2"></i>
+                            </div>
+                            <h3 class="h4 fw-bold lang-es" itemprop="name">Automatización de Datos basada en APIs</h3>
+                            <h3 class="h4 fw-bold lang-en" itemprop="name">API-based Data Automation</h3>
+                            <p class="text-muted lang-es" itemprop="description">
+                                Integramos APIs de terceros para automatizar la recopilación y procesamiento de datos, creando flujos de trabajo eficientes y confiables.
+                            </p>
+                            <p class="text-muted lang-en" itemprop="description">
+                                We integrate third-party APIs to automate data collection and processing, creating efficient and reliable workflows.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">REST APIs</span>
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Automation</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Data Cleansing and Structuring -->
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm service-card luxury-card animate-on-scroll" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="service-icon luxury-bg-primary text-white rounded-circle p-3 mb-4 d-inline-flex">
+                                <i class="fas fa-broom fs-2"></i>
+                            </div>
+                            <h3 class="h4 fw-bold lang-es" itemprop="name">Limpieza y Estructuración de Datos</h3>
+                            <h3 class="h4 fw-bold lang-en" itemprop="name">Data Cleansing and Structuring</h3>
+                            <p class="text-muted lang-es" itemprop="description">
+                                Limpiamos, normalizamos y estructuramos sus datos para garantizar precisión y consistencia en todos sus análisis y reportes.
+                            </p>
+                            <p class="text-muted lang-en" itemprop="description">
+                                We clean, normalize and structure your data to ensure accuracy and consistency across all your analyses and reports.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Python</span>
+                                <span class="tech-badge">Pandas</span>
+                                <span class="tech-badge">ETL</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Dashboard Integration -->
+                <div class="col-md-6">
+                    <div class="card h-100 border-0 shadow-sm service-card luxury-card animate-on-scroll" itemprop="makesOffer" itemscope itemtype="https://schema.org/Offer">
+                        <div class="card-body p-4 d-flex flex-column">
+                            <div class="service-icon luxury-bg-primary text-white rounded-circle p-3 mb-4 d-inline-flex">
+                                <i class="fas fa-chart-line fs-2"></i>
+                            </div>
+                            <h3 class="h4 fw-bold lang-es" itemprop="name">Integración con Dashboards (Power BI, Tableau)</h3>
+                            <h3 class="h4 fw-bold lang-en" itemprop="name">Dashboard Integration (Power BI, Tableau)</h3>
+                            <p class="text-muted lang-es" itemprop="description">
+                                Visualizamos sus datos en dashboards interactivos y en tiempo real usando Power BI, Tableau o interfaces web personalizadas.
+                            </p>
+                            <p class="text-muted lang-en" itemprop="description">
+                                We visualize your data in interactive, real-time dashboards using Power BI, Tableau, or custom web interfaces.
+                            </p>
+                            <div class="tech-stack">
+                                <span class="tech-badge">Power BI</span>
+                                <span class="tech-badge">Tableau</span>
+                                <span class="tech-badge">Dashboards</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">Tecnologías que Utilizamos</h2>
+                <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Technologies We Use</h2>
+                <p class="lead text-muted lang-es">
+                    Trabajamos con las tecnologías más modernas para automatización y visualización de datos.
+                </p>
+                <p class="lead text-muted lang-en">
+                    We work with the most modern technologies for data automation and visualization.
+                </p>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-2 col-md-4 col-6 text-center">
+                    <div class="tech-item animate-on-scroll">
+                        <i class="fab fa-python fa-3x text-warning mb-3"></i>
+                        <h5 class="fw-bold">Python</h5>
+                        <p class="text-muted small lang-es">Automatización</p>
+                        <p class="text-muted small lang-en">Automation</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 text-center">
+                    <div class="tech-item animate-on-scroll">
+                        <i class="fas fa-spider fa-3x text-success mb-3"></i>
+                        <h5 class="fw-bold">Scrapy</h5>
+                        <p class="text-muted small lang-es">Web Scraping</p>
+                        <p class="text-muted small lang-en">Web Scraping</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 text-center">
+                    <div class="tech-item animate-on-scroll">
+                        <i class="fas fa-chart-bar fa-3x text-info mb-3"></i>
+                        <h5 class="fw-bold">Power BI</h5>
+                        <p class="text-muted small lang-es">Visualización</p>
+                        <p class="text-muted small lang-en">Visualization</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 text-center">
+                    <div class="tech-item animate-on-scroll">
+                        <i class="fas fa-chart-pie fa-3x text-primary mb-3"></i>
+                        <h5 class="fw-bold">Tableau</h5>
+                        <p class="text-muted small lang-es">Dashboards</p>
+                        <p class="text-muted small lang-en">Dashboards</p>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-4 col-6 text-center">
+                    <div class="tech-item animate-on-scroll">
+                        <i class="fas fa-plug fa-3x text-dark mb-3"></i>
+                        <h5 class="fw-bold">APIs</h5>
+                        <p class="text-muted small lang-es">Integración</p>
+                        <p class="text-muted small lang-en">Integration</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">Nuestro Proceso de Automatización</h2>
+                <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Our Automation Process</h2>
+                <p class="lead text-muted lang-es">
+                    Seguimos una metodología probada para garantizar resultados excepcionales en cada proyecto de datos.
+                </p>
+                <p class="lead text-muted lang-en">
+                    We follow a proven methodology to ensure exceptional results in every data project.
+                </p>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step">
+                        <div class="step-number">1</div>
+                        <h4 class="h5 fw-bold lang-es">Análisis de Requisitos</h4>
+                        <h4 class="h5 fw-bold lang-en">Requirements Analysis</h4>
+                        <p class="text-muted lang-es">
+                            Comprendemos sus necesidades de datos, fuentes objetivo y el formato de salida requerido.
+                        </p>
+                        <p class="text-muted lang-en">
+                            We understand your data needs, target sources, and required output format.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step">
+                        <div class="step-number">2</div>
+                        <h4 class="h5 fw-bold lang-es">Desarrollo del Pipeline</h4>
+                        <h4 class="h5 fw-bold lang-en">Pipeline Development</h4>
+                        <p class="text-muted lang-es">
+                            Construimos pipelines de datos robustos y escalables para extracción y procesamiento.
+                        </p>
+                        <p class="text-muted lang-en">
+                            We build robust and scalable data pipelines for extraction and processing.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step">
+                        <div class="step-number">3</div>
+                        <h4 class="h5 fw-bold lang-es">Limpieza y Validación</h4>
+                        <h4 class="h5 fw-bold lang-en">Cleansing & Validation</h4>
+                        <p class="text-muted lang-es">
+                            Limpiamos y validamos los datos para garantizar precisión y consistencia.
+                        </p>
+                        <p class="text-muted lang-en">
+                            We clean and validate data to ensure accuracy and consistency.
+                        </p>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <div class="process-step">
+                        <div class="step-number">4</div>
+                        <h4 class="h5 fw-bold lang-es">Entrega y Visualización</h4>
+                        <h4 class="h5 fw-bold lang-en">Delivery & Visualization</h4>
+                        <p class="text-muted lang-es">
+                            Entregamos datos en el formato deseado e integramos con sus dashboards.
+                        </p>
+                        <p class="text-muted lang-en">
+                            We deliver data in your desired format and integrate with your dashboards.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">Preguntas Frecuentes</h2>
+                <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Frequently Asked Questions</h2>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion" id="faqAccordion">
+                        <div class="accordion-item luxury-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                    <span class="lang-es">¿Para qué se usa el web scraping?</span>
+                                    <span class="lang-en">What is web scraping used for?</span>
+                                </button>
+                            </h2>
+                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="lang-es">El web scraping te permite recopilar automáticamente información de sitios web para investigación, precios, análisis de competencia o insights basados en datos.</span>
+                                    <span class="lang-en">Web scraping lets you automatically collect information from websites for research, pricing, competitor analysis, or data-driven insights.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item luxury-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                    <span class="lang-es">¿Es legal el web scraping?</span>
+                                    <span class="lang-en">Is web scraping legal?</span>
+                                </button>
+                            </h2>
+                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="lang-es">Sí — seguimos todos los estándares éticos y legales, asegurando el cumplimiento con los términos de servicio de los sitios y las regulaciones de protección de datos.</span>
+                                    <span class="lang-en">Yes — we follow all ethical and legal standards, ensuring compliance with site terms of service and data-protection regulations.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item luxury-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                    <span class="lang-es">¿En qué formatos pueden entregar los datos?</span>
+                                    <span class="lang-en">What formats can you deliver the data in?</span>
+                                </button>
+                            </h2>
+                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="lang-es">Exportamos datos en formatos JSON, CSV o directamente a bases de datos, y podemos integrarlos con dashboards o APIs.</span>
+                                    <span class="lang-en">We export data in JSON, CSV, or direct-to-database formats, and can integrate it with dashboards or APIs.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item luxury-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                    <span class="lang-es">¿Pueden automatizar la recopilación recurrente de datos?</span>
+                                    <span class="lang-en">Can you automate recurring data collection?</span>
+                                </button>
+                            </h2>
+                            <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="lang-es">Sí. Programamos trabajos de scraping recurrentes — diarios, semanales o mensuales — para que sus conjuntos de datos se mantengan actualizados automáticamente.</span>
+                                    <span class="lang-en">Yes. We schedule recurring scraping jobs—daily, weekly, or monthly—so your datasets stay current automatically.</span>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="accordion-item luxury-card">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5">
+                                    <span class="lang-es">¿Construyen dashboards personalizados?</span>
+                                    <span class="lang-en">Do you build custom dashboards?</span>
+                                </button>
+                            </h2>
+                            <div id="faq5" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                                <div class="accordion-body">
+                                    <span class="lang-es">Absolutamente. Visualizamos datos extraídos en dashboards en tiempo real usando Power BI, Tableau o interfaces web personalizadas.</span>
+                                    <span class="lang-en">Absolutely. We visualize scraped data in real-time dashboards using Power BI, Tableau, or custom web interfaces.</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section id="contact" class="py-5 luxury-bg-primary text-white">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-3 lang-es">¿Listo para Automatizar sus Datos?</h2>
+                    <h2 class="display-5 fw-bold mb-3 lang-en">Ready to Automate Your Data?</h2>
+                    
+                    <p class="lead mb-4 lang-es">
+                        Contacte con <strong>SalvonixTech</strong> hoy mismo. Nuestro equipo en <strong>Barcelona</strong> está preparado para ayudarle a transformar sus datos en insights accionables.
+                    </p>
+                    <p class="lead mb-4 lang-en">
+                        Contact <strong>SalvonixTech</strong> today. Our team in <strong>Barcelona</strong> is ready to help you transform your data into actionable insights.
+                    </p>
+                    
+                    <div class="d-flex flex-wrap justify-content-center gap-3">
+                        <a href="/contact" class="btn btn-light btn-lg px-4 luxury-btn lang-es">
+                            <i class="bi bi-whatsapp me-2"></i>Solicitar Presupuesto
+                        </a>
+                        <a href="/contact" class="btn btn-light btn-lg px-4 luxury-btn lang-en">
+                            <i class="bi bi-whatsapp me-2"></i>Request Quote
+                        </a>
+                        
+                        <a href="tel:+34667756999" class="btn btn-outline-light btn-lg px-4 luxury-btn lang-es">
+                            <i class="bi bi-telephone me-2"></i>+34 667 756 999
+                        </a>
+                        <a href="tel:+34667756999" class="btn btn-outline-light btn-lg px-4 luxury-btn lang-en">
+                            <i class="bi bi-telephone me-2"></i>+34 667 756 999
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO & Marketing</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO & Marketing</a></li>
+                        <li class="mb-2"><a href="/services/data-automation" class="text-light text-decoration-none lang-es">Automatización de Datos</a><a href="/services/data-automation" class="text-light text-decoration-none lang-en">Data Automation</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="bi bi-geo-alt me-2"></i>
+                            <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                                <span itemprop="streetAddress">Carrer Llobregat, 79/81</span>,
+                                <span itemprop="addressLocality">Barcelona</span>,
+                                <span itemprop="addressCountry">Spain</span>
+                                <span itemprop="postalCode">08028</span>
+                            </span>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-telephone me-2"></i>
+                            <a href="tel:+34667756999" class="text-light text-decoration-none" itemprop="telephone">+34 667 756 999</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="bi bi-envelope me-2"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none" itemprop="email">info@salvonixtech.net</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end mt-3 mt-md-0">
+                    <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                    <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                    <a href="/Términos" class="text-light text-decoration-none me-3 lang-es">Términos de Uso</a>
+                    <a href="/Términos" class="text-light text-decoration-none me-3 lang-en">Terms of Use</a>
+                    <a href="/legal/cookies" class="text-light text-decoration-none lang-es">Cookies</a>
+                    <a href="/legal/cookies" class="text-light text-decoration-none lang-en">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top Button -->
+    <button id="scrollToTop" class="btn luxury-bg-primary text-white rounded-circle shadow" aria-label="Scroll to top">
+        <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

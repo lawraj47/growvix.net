@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/BlogPosting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Progressive Web Apps: El Futuro del Desarrollo Web | SalvonixTech</title>
+    <meta name="description" content="Descubre cómo las Progressive Web Apps están revolucionando la experiencia web y por qué deberías considerarlas para tu próximo proyecto.">
+    <meta name="keywords" content="progressive web apps, pwa, desarrollo web, aplicaciones web, service workers, web app manifest">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog/progressive-web-apps">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog/progressive-web-apps">
+    <meta property="og:title" content="Progressive Web Apps: El Futuro del Desarrollo Web | SalvonixTech">
+    <meta property="og:description" content="Descubre cómo las Progressive Web Apps están revolucionando la experiencia web y por qué deberías considerarlas para tu próximo proyecto.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog/progressive-web-apps">
+    <meta property="twitter:title" content="Progressive Web Apps: El Futuro del Desarrollo Web | SalvonixTech">
+    <meta property="twitter:description" content="Descubre cómo las Progressive Web Apps están revolucionando la experiencia web y por qué deberías considerarlas para tu próximo proyecto.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="ES-CT">
+    <meta name="geo.placename" content="Barcelona">
+    <meta name="geo.position" content="41.3851;2.1734">
+    <meta name="ICBM" content="41.3851, 2.1734">
+    <meta name="language" content="es-ES">
+    <meta name="rating" content="general">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="copyright" content="Copyright 2025 SalvonixTech">
+    <meta name="company" content="SalvonixTech">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Progressive Web Apps: El Futuro del Desarrollo Web",
+      "description": "Descubre cómo las Progressive Web Apps están revolucionando la experiencia web y por qué deberías considerarlas para tu próximo proyecto.",
+      "datePublished": "2024-01-25",
+      "dateModified": "2024-01-25",
+      "author": {
+        "@type": "Person",
+        "name": "Equipo SalvonixTech"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog/progressive-web-apps"
+      },
+      "url": "https://www.salvonixtech.net/blog/progressive-web-apps",
+      "image": "https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+      "keywords": "progressive web apps, pwa, desarrollo web, aplicaciones web, service workers, web app manifest",
+      "articleSection": "PWA",
+      "articleBody": "Las Progressive Web Apps (PWA) representan una evolución significativa en el desarrollo web, combinando lo mejor de las aplicaciones web y nativas. En este artículo exploramos sus características, ventajas y cómo implementarlas."
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="https://www.salvonixtech.net/blog/progressive-web-apps" />
+    <link rel="alternate" hreflang="en" href="https://www.salvonixtech.net/en/blog/progressive-web-apps" />
+    <link rel="alternate" hreflang="x-default" href="https://www.salvonixtech.net/blog/progressive-web-apps" />
+    
+    <style>
+        .article-hero {
+            background: linear-gradient(135deg, #0f172a 0%, #1e293b 50%, #c2410c 100%);
+            color: white;
+            padding: 4rem 0;
+        }
+        .article-content {
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+        .article-content h2 {
+            margin-top: 2.5rem;
+            margin-bottom: 1.5rem;
+            color: #0f172a;
+            border-bottom: 2px solid #c2410c;
+            padding-bottom: 0.5rem;
+        }
+        .article-content h3 {
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+            color: #1e293b;
+        }
+        .feature-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .feature-list li {
+            margin-bottom: 0.8rem;
+            padding-left: 2rem;
+            position: relative;
+        }
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: #c2410c;
+            font-weight: bold;
+        }
+        .code-block {
+            background-color: #f8f9fa;
+            border-left: 4px solid #c2410c;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 0 0.375rem 0.375rem 0;
+            font-family: 'Courier New', monospace;
+            overflow-x: auto;
+        }
+        .table-features {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        .table-features th, .table-features td {
+            border: 1px solid #dee2e6;
+            padding: 0.75rem;
+            text-align: left;
+        }
+        .table-features th {
+            background-color: #f8f9fa;
+            font-weight: 600;
+        }
+        .table-features tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .author-info {
+            background-color: #f8f9fa;
+            border-radius: 0.5rem;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+        .share-buttons {
+            display: flex;
+            gap: 0.5rem;
+            margin: 2rem 0;
+        }
+        .share-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 2.5rem;
+            height: 2.5rem;
+            border-radius: 50%;
+            background-color: #f8f9fa;
+            color: #0f172a;
+            transition: all 0.3s ease;
+        }
+        .share-btn:hover {
+            background-color: #c2410c;
+            color: white;
+            transform: translateY(-2px);
+        }
+        .related-articles {
+            background-color: #f8f9fa;
+            padding: 3rem 0;
+        }
+    </style>
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+ <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/services" itemprop="url">
+                                <span class="lang-es">Services</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Article Hero Section -->
+    <section class="article-hero" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/" class="text-light">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/blog" class="text-light">Blog</a></li>
+                            <li class="breadcrumb-item"><a href="#" class="text-light">PWA</a></li>
+                            <li class="breadcrumb-item active text-light" aria-current="page">Progressive Web Apps</li>
+                        </ol>
+                    </nav>
+                    
+                    <div class="article-meta mb-4">
+                        <span class="badge bg-accent mb-3">PWA</span>
+                        <h1 class="display-4 fw-bold mb-3" itemprop="headline">Progressive Web Apps: El Futuro del Desarrollo Web</h1>
+                        <div class="d-flex flex-wrap align-items-center text-light opacity-75">
+                            <div class="me-4">
+                                <i class="bi bi-person me-1"></i>
+                                <span itemprop="author">Equipo SalvonixTech</span>
+                            </div>
+                            <div class="me-4">
+                                <i class="bi bi-calendar me-1"></i>
+                                <time datetime="2024-01-25" itemprop="datePublished">25 Enero, 2024</time>
+                            </div>
+                            <div>
+                                <i class="bi bi-clock me-1"></i>
+                                <span>10 min de lectura</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Article Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <article class="article-content" itemprop="articleBody">
+                        <div class="mb-4">
+                            <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                                 alt="Progressive Web Apps" class="img-fluid rounded shadow" itemprop="image">
+                        </div>
+                        
+                        <p class="lead">Las <strong>Progressive Web Apps (PWA)</strong> representan una evolución significativa en el desarrollo web, combinando lo mejor de las aplicaciones web y nativas. En este artículo exploramos sus características, ventajas y cómo implementarlas en tus proyectos.</p>
+                        
+                        <h2>¿Qué son las Progressive Web Apps?</h2>
+                        <p>Las Progressive Web Apps son aplicaciones web que utilizan tecnologías web modernas para ofrecer una experiencia similar a la de una aplicación nativa. Se caracterizan por ser:</p>
+                        
+                        <ul class="feature-list">
+                            <li><strong>Progresivas</strong>: Funcionan para todos los usuarios, independientemente del navegador que utilicen.</li>
+                            <li><strong>Responsivas</strong>: Se adaptan a cualquier dispositivo: escritorio, móvil, tablet, etc.</li>
+                            <li><strong>Independientes de la conectividad</strong>: Pueden funcionar sin conexión o con redes lentas gracias a los Service Workers.</li>
+                            <li><strong>Similares a apps</strong>: Ofrecen una experiencia similar a las aplicaciones nativas con interacciones y navegación.</li>
+                            <li><strong>Actualizadas</strong>: Siempre están actualizadas gracias al proceso de actualización de los Service Workers.</li>
+                            <li><strong>Seguras</strong>: Se sirven a través de HTTPS para evitar intrusiones y garantizar la integridad del contenido.</li>
+                            <li><strong>Descubribles</strong>: Son identificables como "aplicaciones" gracias a los W3C manifests y el registro de Service Worker.</li>
+                            <li><strong>Re-enganchables</strong>: Facilitan funciones como notificaciones push para mantener la interacción con los usuarios.</li>
+                            <li><strong>Instalables</strong>: Permiten a los usuarios "mantener" las aplicaciones que consideran más útiles sin necesidad de pasar por una tienda de aplicaciones.</li>
+                            <li><strong>Enlazables</strong>: Se pueden compartir fácilmente a través de una URL, sin requerir una instalación compleja.</li>
+                        </ul>
+                        
+                        <h2>Ventajas de las PWA frente a las apps nativas</h2>
+                        
+                        <div class="table-responsive">
+                            <table class="table-features">
+                                <thead>
+                                    <tr>
+                                        <th>Característica</th>
+                                        <th>PWA</th>
+                                        <th>App Nativa</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Desarrollo multiplataforma</td>
+                                        <td>✓ Un solo código base</td>
+                                        <td>Diferentes códigos por plataforma</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Distribución</td>
+                                        <td>Directa desde la web</td>
+                                        <td>Requiere tiendas de aplicaciones</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Actualizaciones</td>
+                                        <td>Automáticas e inmediatas</td>
+                                        <td>Requieren aprobación y descarga</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Tamaño de la aplicación</td>
+                                        <td>Generalmente más pequeño</td>
+                                        <td>Puede ser más grande</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Descubribilidad</td>
+                                        <td>Indexable por motores de búsqueda</td>
+                                        <td>Solo dentro de las tiendas</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Instalación</td>
+                                        <td>Sin tienda de aplicaciones</td>
+                                        <td>Requiere tienda de aplicaciones</td>
+                                    </tr>
+                                    <tr>
+                                        <td>Acceso al dispositivo</td>
+                                        <td>Limitado (pero en mejora)</td>
+                                        <td>Acceso completo</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <h2>Componentes clave de una PWA</h2>
+                        
+                        <h3>1. Service Workers</h3>
+                        <p>Los Service Workers son scripts que tu navegador ejecuta en segundo plano, separados de una página web, abriendo la puerta a funciones que no necesitan una página web o interacción del usuario. Son fundamentales para:</p>
+                        
+                        <ul>
+                            <li>Cacheo de recursos para funcionamiento offline</li>
+                            <li>Interceptación de solicitudes de red</li>
+                            <li>Recibimiento de notificaciones push</li>
+                            <li>Sincronización en segundo plano</li>
+                        </ul>
+                        
+                        <div class="code-block">
+                            <code>
+// Ejemplo básico de Service Worker<br>
+self.addEventListener('install', function(event) {<br>
+&nbsp;&nbsp;event.waitUntil(<br>
+&nbsp;&nbsp;&nbsp;&nbsp;caches.open('v1').then(function(cache) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return cache.addAll([<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'/',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'/styles/main.css',<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'/script/main.js'<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;]);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;})<br>
+&nbsp;&nbsp;);<br>
+});<br>
+<br>
+self.addEventListener('fetch', function(event) {<br>
+&nbsp;&nbsp;event.respondWith(<br>
+&nbsp;&nbsp;&nbsp;&nbsp;caches.match(event.request).then(function(response) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return response || fetch(event.request);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;})<br>
+&nbsp;&nbsp;);<br>
+});
+                            </code>
+                        </div>
+                        
+                        <h3>2. Web App Manifest</h3>
+                        <p>El Web App Manifest es un archivo JSON simple que proporciona información sobre la aplicación web en un formato estructurado. Permite a los desarrolladores controlar cómo aparece la aplicación al usuario.</p>
+                        
+                        <div class="code-block">
+                            <code>
+{<br>
+&nbsp;&nbsp;"name": "Mi Aplicación Progresiva",<br>
+&nbsp;&nbsp;"short_name": "MiApp",<br>
+&nbsp;&nbsp;"description": "Una aplicación progresiva increíble",<br>
+&nbsp;&nbsp;"start_url": "/",<br>
+&nbsp;&nbsp;"display": "standalone",<br>
+&nbsp;&nbsp;"background_color": "#ffffff",<br>
+&nbsp;&nbsp;"theme_color": "#c2410c",<br>
+&nbsp;&nbsp;"icons": [<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"src": "icon-192x192.png",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"sizes": "192x192",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"type": "image/png"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;},<br>
+&nbsp;&nbsp;&nbsp;&nbsp;{<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"src": "icon-512x512.png",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"sizes": "512x512",<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"type": "image/png"<br>
+&nbsp;&nbsp;&nbsp;&nbsp;}<br>
+&nbsp;&nbsp;]<br>
+}
+                            </code>
+                        </div>
+                        
+                        <h3>3. HTTPS</h3>
+                        <p>Las PWA requieren HTTPS para garantizar la seguridad de los datos y la integridad del contenido. Esto es especialmente importante para los Service Workers, que pueden interceptar y modificar solicitudes de red.</p>
+                        
+                        <h2>Casos de éxito de PWA</h2>
+                        <p>Varias empresas importantes han implementado PWA con resultados notables:</p>
+                        
+                        <ul>
+                            <li><strong>Twitter Lite</strong>: Redujo el uso de datos en un 70% y aumentó las tasas de interacción.</li>
+                            <li><strong>Pinterest</strong>: Aumentó el tiempo de participación en un 40% y las ganancias de ad en un 44%.</li>
+                            <li><strong>Uber</strong>: Carga en menos de 3 segundos incluso en redes 2G.</li>
+                            <li><strong>Starbucks</strong>: Permite pedidos sin conexión con una PWA que es un 99% más pequeña que su aplicación iOS nativa.</li>
+                        </ul>
+                        
+                        <h2>Cómo implementar una PWA paso a paso</h2>
+                        
+                        <h3>Paso 1: Crear el Web App Manifest</h3>
+                        <p>Crea un archivo <code>manifest.json</code> con la información básica de tu aplicación y enlázalo en el <code>&lt;head&gt;</code> de tu HTML:</p>
+                        
+                        <div class="code-block">
+                            <code>
+&lt;link rel="manifest" href="/manifest.json"&gt;
+                            </code>
+                        </div>
+                        
+                        <h3>Paso 2: Registrar un Service Worker</h3>
+                        <p>En tu archivo JavaScript principal, registra el Service Worker:</p>
+                        
+                        <div class="code-block">
+                            <code>
+if ('serviceWorker' in navigator) {<br>
+&nbsp;&nbsp;window.addEventListener('load', function() {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;navigator.serviceWorker.register('/sw.js')<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;.then(function(registration) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;console.log('ServiceWorker registration successful');<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}, function(err) {<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;console.log('ServiceWorker registration failed: ', err);<br>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;});<br>
+&nbsp;&nbsp;});<br>
+}
+                            </code>
+                        </div>
+                        
+                        <h3>Paso 3: Implementar estrategias de cache</h3>
+                        <p>En tu Service Worker, implementa estrategias de cache según tus necesidades:</p>
+                        
+                        <ul>
+                            <li><strong>Cache First</strong>: Ideal para recursos estáticos que no cambian frecuentemente.</li>
+                            <li><strong>Network First</strong>: Para contenido que necesita estar actualizado.</li>
+                            <li><strong>Stale-While-Revalidate</strong>: Sirve contenido del cache mientras busca una versión actualizada en segundo plano.</li>
+                        </ul>
+                        
+                        <h3>Paso 4: Agregar meta tags para iOS</h3>
+                        <p>Aunque iOS tiene soporte limitado para PWA, puedes mejorar la experiencia con meta tags específicos:</p>
+                        
+                        <div class="code-block">
+                            <code>
+&lt;meta name="apple-mobile-web-app-capable" content="yes"&gt;<br>
+&lt;meta name="apple-mobile-web-app-status-bar-style" content="default"&gt;<br>
+&lt;meta name="apple-mobile-web-app-title" content="Mi App"&gt;<br>
+&lt;link rel="apple-touch-icon" href="/icon-192x192.png"&gt;
+                            </code>
+                        </div>
+                        
+                        <h2>Herramientas para desarrollar PWA</h2>
+                        
+                        <ul>
+                            <li><strong>Lighthouse</strong>: Herramienta de auditoría automatizada para mejorar la calidad de las PWA.</li>
+                            <li><strong>Workbox</strong>: Librerías y herramientas para Service Workers y cacheo.</li>
+                            <li><strong>PWA Builder</strong>: Generador de PWA que ayuda a crear el manifest y Service Worker.</li>
+                            <li><strong>Vue CLI / Create React App</strong>: Incluyen soporte para PWA out-of-the-box.</li>
+                        </ul>
+                        
+                        <h2>Conclusión</h2>
+                        <p>Las Progressive Web Apps representan el futuro del desarrollo web, ofreciendo una experiencia de usuario superior sin las limitaciones de las aplicaciones nativas. Con un solo código base, distribución directa y capacidades offline, las PWA son una solución poderosa para empresas y desarrolladores que buscan alcanzar a todos los usuarios, independientemente de su dispositivo o conexión.</p>
+                        
+                        <p>En SalvonixTech, estamos especializados en el desarrollo de Progressive Web Apps que ofrecen experiencias de usuario excepcionales. Si estás considerando desarrollar una PWA para tu negocio, <a href="/contact">contáctanos</a> para discutir cómo podemos ayudarte.</p>
+                        
+                        <div class="author-info">
+                            <div class="d-flex align-items-center">
+                                <div class="flex-shrink-0">
+                                    <img src="assets/images/team-avatar.jpg" alt="Equipo SalvonixTech" class="rounded-circle" width="60" height="60">
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5 class="mb-1">Equipo SalvonixTech</h5>
+                                    <p class="mb-0 text-muted">Especialistas en desarrollo web y móvil con sede en Barcelona. Creemos en la tecnología como herramienta para impulsar negocios y mejorar experiencias.</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="share-buttons">
+                            <span class="me-3 fw-bold">Compartir:</span>
+                            <a href="#" class="share-btn" aria-label="Compartir en Twitter">
+                                <i class="bi bi-twitter"></i>
+                            </a>
+                            <a href="#" class="share-btn" aria-label="Compartir en LinkedIn">
+                                <i class="bi bi-linkedin"></i>
+                            </a>
+                            <a href="#" class="share-btn" aria-label="Compartir en Facebook">
+                                <i class="bi bi-facebook"></i>
+                            </a>
+                            <a href="#" class="share-btn" aria-label="Compartir por correo">
+                                <i class="bi bi-envelope"></i>
+                            </a>
+                        </div>
+                    </article>
+                    
+                    <!-- Comments Section -->
+                    <div class="mt-5 pt-4 border-top">
+                        <h3 class="mb-4">Comentarios</h3>
+                        <div class="card border-0 shadow-sm">
+                            <div class="card-body">
+                                <p class="text-muted text-center py-4">Los comentarios están deshabilitados temporalmente. <a href="/contact">Contáctanos</a> si tienes alguna pregunta.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Table of Contents -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">Contenido del Artículo</h5>
+                                <nav class="nav flex-column">
+                                    <a class="nav-link luxury-link py-1" href="#que-son-pwa">¿Qué son las Progressive Web Apps?</a>
+                                    <a class="nav-link luxury-link py-1" href="#ventajas-pwa">Ventajas de las PWA</a>
+                                    <a class="nav-link luxury-link py-1" href="#componentes-pwa">Componentes clave</a>
+                                    <a class="nav-link luxury-link py-1" href="#casos-exito">Casos de éxito</a>
+                                    <a class="nav-link luxury-link py-1" href="#implementacion">Cómo implementar una PWA</a>
+                                    <a class="nav-link luxury-link py-1" href="#herramientas">Herramientas</a>
+                                </nav>
+                            </div>
+                        </div>
+                        
+                        <!-- Categories Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">Categorías</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span>Desarrollo Web</span>
+                                            <span class="badge bg-accent rounded-pill">12</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span>Apps Móviles</span>
+                                            <span class="badge bg-accent rounded-pill">8</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span>PWA</span>
+                                            <span class="badge bg-accent rounded-pill">5</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span>JavaScript</span>
+                                            <span class="badge bg-accent rounded-pill">7</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span>Optimización</span>
+                                            <span class="badge bg-accent rounded-pill">4</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Popular Posts Widget -->
+                        <div class="card border-0 shadow-sm luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title mb-3">Artículos Relacionados</h5>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/tendencias-desarrollo-web-2024" class="text-decoration-none">
+                                        <h6 class="mb-1">Tendencias en Desarrollo Web para 2024</h6>
+                                    </a>
+                                    <small class="text-muted"><i class="bi bi-calendar me-1"></i> 15 Mar, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/react-native-vs-flutter" class="text-decoration-none">
+                                        <h6 class="mb-1">React Native vs Flutter: ¿Cuál Elegir?</h6>
+                                    </a>
+                                    <small class="text-muted"><i class="bi bi-calendar me-1"></i> 8 Mar, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post">
+                                    <a href="blog/mejores-practicas-react" class="text-decoration-none">
+                                        <h6 class="mb-1">Mejores Prácticas en Desarrollo con React</h6>
+                                    </a>
+                                    <small class="text-muted"><i class="bi bi-calendar me-1"></i> 8 Feb, 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Articles -->
+    <section class="related-articles">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <h2 class="h3 fw-bold mb-4 text-center">Artículos Relacionados</h2>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="Optimización SEO Técnica" style="height: 200px; object-fit: cover;">
+                            <div class="blog-category">SEO</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="blog-date mb-2"><i class="bi bi-calendar me-1"></i> 1 Marzo, 2024</div>
+                            <h5 class="card-title">Guía Completa de SEO Técnico para 2024</h5>
+                            <p class="card-text text-muted blog-excerpt">
+                                Mejora el posicionamiento de tu sitio web con estas estrategias de SEO técnico probadas y actualizadas.
+                            </p>
+                            <a href="blog/guia-seo-tecnico-2024" class="btn btn-link text-accent p-0">
+                                Leer más <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="React Best Practices" style="height: 200px; object-fit: cover;">
+                            <div class="blog-category">React</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="blog-date mb-2"><i class="bi bi-calendar me-1"></i> 8 Febrero, 2024</div>
+                            <h5 class="card-title">Mejores Prácticas en Desarrollo con React</h5>
+                            <p class="card-text text-muted blog-excerpt">
+                                Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables.
+                            </p>
+                            <a href="blog/mejores-practicas-react" class="btn btn-link text-accent p-0">
+                                Leer más <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-md-4">
+                    <div class="card blog-card h-100 border-0 shadow-sm">
+                        <div class="position-relative">
+                            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                 class="card-img-top" alt="E-commerce Performance" style="height: 200px; object-fit: cover;">
+                            <div class="blog-category">E-commerce</div>
+                        </div>
+                        <div class="card-body">
+                            <div class="blog-date mb-2"><i class="bi bi-calendar me-1"></i> 15 Febrero, 2024</div>
+                            <h5 class="card-title">Optimización de Rendimiento para E-commerce</h5>
+                            <p class="card-text text-muted blog-excerpt">
+                                Estrategias avanzadas para mejorar la velocidad y experiencia de usuario en tiendas online.
+                            </p>
+                            <a href="blog/optimizacion-rendimiento-ecommerce" class="btn btn-link text-accent p-0">
+                                Leer más <i class="bi bi-arrow-right ms-1"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-3 luxury-heading text-center">Suscríbete a Nuestro Blog</h2>
+                    
+                    <p class="lead mb-4">
+                        Recibe las últimas noticias, tutoriales y tendencias en desarrollo web y móvil directamente en tu correo.
+                    </p>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <form class="d-flex gap-2">
+                                <input type="email" class="form-control form-control-lg" placeholder="Tu correo electrónico" required>
+                                <button type="submit" class="btn btn-dark btn-lg px-4 luxury-btn">Suscribirse</button>
+                            </form>
+                            <small class="text-muted mt-2 d-block">
+                                Nos tomamos en serio tu privacidad. Puedes darte de baja en cualquier momento.
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 81  </p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 81 </p>
+                                <p class="mb-0 text-light">08904 L'Hospitalet de Llobregat, Barcelona, España</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34631244993" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34631244993" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

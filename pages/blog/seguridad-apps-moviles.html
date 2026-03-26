@@ -1,0 +1,966 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/BlogPosting">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Seguridad en Aplicaciones Móviles: Guía Completa | SalvonixTech</title>
+    <meta name="description" content="Guía completa sobre seguridad en aplicaciones móviles. Medidas esenciales para proteger tus apps contra amenazas y vulnerabilidades.">
+    <meta name="keywords" content="seguridad apps móviles, seguridad android, seguridad ios, protección datos móviles, vulnerabilidades móviles">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog/seguridad-apps-moviles">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog/seguridad-apps-moviles">
+    <meta property="og:title" content="Seguridad en Aplicaciones Móviles: Guía Completa | SalvonixTech">
+    <meta property="og:description" content="Guía completa sobre seguridad en aplicaciones móviles. Medidas esenciales para proteger tus apps contra amenazas y vulnerabilidades.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog/seguridad-apps-moviles">
+    <meta property="twitter:title" content="Seguridad en Aplicaciones Móviles: Guía Completa | SalvonixTech">
+    <meta property="twitter:description" content="Guía completa sobre seguridad en aplicaciones móviles. Medidas esenciales para proteger tus apps contra amenazas y vulnerabilidades.">
+    <meta property="twitter:image" content="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "headline": "Seguridad en Aplicaciones Móviles: Guía Completa",
+      "description": "Guía completa sobre seguridad en aplicaciones móviles. Medidas esenciales para proteger tus apps contra amenazas y vulnerabilidades.",
+      "datePublished": "2024-02-01",
+      "dateModified": "2024-02-01",
+      "author": {
+        "@type": "Person",
+        "name": "Equipo SalvonixTech"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "SalvonixTech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog/seguridad-apps-moviles"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80",
+        "width": "1200",
+        "height": "800"
+      },
+      "keywords": "seguridad apps móviles, seguridad android, seguridad ios, protección datos móviles, vulnerabilidades móviles",
+      "articleSection": "Seguridad",
+      "articleBody": "En la era digital actual, la seguridad de las aplicaciones móviles se ha convertido en una prioridad crítica para desarrolladores y empresas. Con miles de millones de dispositivos en uso y aplicaciones que manejan datos sensibles, las vulnerabilidades de seguridad pueden tener consecuencias devastadoras..."
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="../favicon-16x16.png">
+    <link rel="manifest" href="../site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="https://www.salvonixtech.net/blog/seguridad-apps-moviles" />
+    <link rel="alternate" hreflang="en" href="https://www.salvonixtech.net/blog/mobile-app-security" />
+    <link rel="alternate" hreflang="x-default" href="https://www.salvonixtech.net/blog/seguridad-apps-moviles" />
+    
+   <link rel="stylesheet" href="/assets/css/custom.css">
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+ <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="https://www.salvonixtech.net/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/services" itemprop="url">
+                                <span class="lang-es">Services</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                        </li>
+                       
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                         <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Post Hero Section -->
+    <section class="blog-post-hero luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-10 mx-auto">
+                    <nav aria-label="breadcrumb">
+                        <ol class="breadcrumb">
+                            <li class="breadcrumb-item"><a href="/" class="text-white-50">Inicio</a></li>
+                            <li class="breadcrumb-item"><a href="/blog" class="text-white-50">Blog</a></li>
+                            <li class="breadcrumb-item active text-accent" aria-current="page">Mobile App</li>
+                        </ol>
+                    </nav>
+                    
+                    <div class="blog-category-badge mb-3">
+                        <span class="badge bg-white text-dark">Seguridad</span>
+                    </div>
+                    
+                    <h1 class="display-4 fw-bold mb-3 lang-es" itemprop="headline">Seguridad en Aplicaciones Móviles: Guía Completa</h1>
+                    <h1 class="display-4 fw-bold mb-3 lang-en" itemprop="headline">Mobile App Security: Complete Guide</h1>
+                    
+                    <div class="blog-meta d-flex align-items-center flex-wrap gap-4 mb-4">
+                        <div class="d-flex align-items-center">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=50&h=50&q=80&crop=face&cs=tinysrgb" 
+                                 alt="Equipo SalvonixTech" class="rounded-circle me-2" width="40" height="40">
+                            <div>
+                                <span class="d-block fw-medium">Equipo SalvonixTech</span>
+                                <small class="text-light">
+                                    <span class="lang-es">Actualizado: 1 Febrero, 2024</span>
+                                    <span class="lang-en">Updated: February 1, 2024</span>
+                                </small>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock me-2"></i>
+                            <span class="lang-es">Tiempo de lectura: 12 min</span>
+                            <span class="lang-en">Reading time: 12 min</span>
+                        </div>
+                    </div>
+                    
+                    <div class="blog-hero-image rounded overflow-hidden shadow-lg mb-4">
+                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" 
+                             alt="Seguridad en Aplicaciones Móviles" class="img-fluid w-100" style="max-height: 500px; object-fit: cover;" itemprop="image">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Post Content -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <article class="blog-post-content" itemprop="articleBody">
+                        <!-- Introduction -->
+                        <div class="mb-5">
+                            <p class="lead lang-es">
+                                En la era digital actual, la seguridad de las aplicaciones móviles se ha convertido en una prioridad crítica para desarrolladores y empresas. Con miles de millones de dispositivos en uso y aplicaciones que manejan datos sensibles, las vulnerabilidades de seguridad pueden tener consecuencias devastadoras.
+                            </p>
+                            <p class="lead lang-en">
+                                In today's digital era, mobile application security has become a critical priority for developers and businesses. With billions of devices in use and applications handling sensitive data, security vulnerabilities can have devastating consequences.
+                            </p>
+                        </div>
+
+                        <!-- Table of Contents -->
+                        <div class="card border-0 shadow-sm mb-5 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">En este artículo:</h5>
+                                <h5 class="card-title lang-en mb-3">In this article:</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2"><a href="#amenazas-comunes" class="text-decoration-none luxury-link lang-es">1. Amenazas comunes en aplicaciones móviles</a><a href="#common-threats" class="text-decoration-none luxury-link lang-en">1. Common threats in mobile applications</a></li>
+                                    <li class="mb-2"><a href="#mejores-practicas" class="text-decoration-none luxury-link lang-es">2. Mejores prácticas de seguridad</a><a href="#best-practices" class="text-decoration-none luxury-link lang-en">2. Security best practices</a></li>
+                                    <li class="mb-2"><a href="#seguridad-android" class="text-decoration-none luxury-link lang-es">3. Seguridad específica para Android</a><a href="#android-security" class="text-decoration-none luxury-link lang-en">3. Android-specific security</a></li>
+                                    <li class="mb-2"><a href="#seguridad-ios" class="text-decoration-none luxury-link lang-es">4. Seguridad específica para iOS</a><a href="#ios-security" class="text-decoration-none luxury-link lang-en">4. iOS-specific security</a></li>
+                                    <li class="mb-2"><a href="#herramientas-seguridad" class="text-decoration-none luxury-link lang-es">5. Herramientas de seguridad</a><a href="#security-tools" class="text-decoration-none luxury-link lang-en">5. Security tools</a></li>
+                                    <li><a href="#conclusion" class="text-decoration-none luxury-link lang-es">6. Conclusión</a><a href="#conclusion" class="text-decoration-none luxury-link lang-en">6. Conclusion</a></li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <!-- Common Threats Section -->
+                        <section id="amenazas-comunes" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">1. Amenazas comunes en aplicaciones móviles</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">1. Common threats in mobile applications</h2>
+                            
+                            <div class="row g-4 mb-4">
+                                <div class="col-md-6">
+                                    <div class="card border-0 shadow-sm h-100 luxury-card">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="icon-circle bg-danger text-white me-3">
+                                                    <i class="bi bi-shield-exclamation"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Almacenamiento inseguro de datos</h5>
+                                                <h5 class="card-title mb-0 lang-en">Insecure data storage</h5>
+                                            </div>
+                                            <p class="card-text lang-es">
+                                                Cuando los datos sensibles se almacenan sin cifrado o en ubicaciones accesibles, los atacantes pueden extraer información confidencial como contraseñas, tokens y datos personales.
+                                            </p>
+                                            <p class="card-text lang-en">
+                                                When sensitive data is stored without encryption or in accessible locations, attackers can extract confidential information such as passwords, tokens, and personal data.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-0 shadow-sm h-100 luxury-card">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="icon-circle bg-warning text-white me-3">
+                                                    <i class="bi bi-bug"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Inyección de código</h5>
+                                                <h5 class="card-title mb-0 lang-en">Code injection</h5>
+                                            </div>
+                                            <p class="card-text lang-es">
+                                                Los atacantes pueden inyectar código malicioso a través de entradas de usuario no validadas, permitiendo la ejecución de comandos no autorizados en el dispositivo.
+                                            </p>
+                                            <p class="card-text lang-en">
+                                                Attackers can inject malicious code through unvalidated user inputs, allowing the execution of unauthorized commands on the device.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-0 shadow-sm h-100 luxury-card">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="icon-circle bg-info text-white me-3">
+                                                    <i class="bi bi-lock"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Comunicaciones no cifradas</h5>
+                                                <h5 class="card-title mb-0 lang-en">Unencrypted communications</h5>
+                                            </div>
+                                            <p class="card-text lang-es">
+                                                El tráfico de red sin cifrar permite a los atacantes interceptar y manipular datos transmitidos entre la aplicación y los servidores.
+                                            </p>
+                                            <p class="card-text lang-en">
+                                                Unencrypted network traffic allows attackers to intercept and manipulate data transmitted between the application and servers.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="col-md-6">
+                                    <div class="card border-0 shadow-sm h-100 luxury-card">
+                                        <div class="card-body">
+                                            <div class="d-flex align-items-center mb-3">
+                                                <div class="icon-circle bg-success text-white me-3">
+                                                    <i class="bi bi-person-x"></i>
+                                                </div>
+                                                <h5 class="card-title mb-0 lang-es">Autenticación débil</h5>
+                                                <h5 class="card-title mb-0 lang-en">Weak authentication</h5>
+                                            </div>
+                                            <p class="card-text lang-es">
+                                                Mecanismos de autenticación insuficientes permiten a los atacantes acceder a cuentas de usuario mediante fuerza bruta o robo de credenciales.
+                                            </p>
+                                            <p class="card-text lang-en">
+                                                Insufficient authentication mechanisms allow attackers to access user accounts through brute force or credential theft.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- Best Practices Section -->
+                        <section id="mejores-practicas" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">2. Mejores prácticas de seguridad</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">2. Security best practices</h2>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Cifrado de datos</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Data encryption</h4>
+                                <p class="lang-es">
+                                    Implementa cifrado robusto para todos los datos sensibles, tanto en tránsito como en reposo. Utiliza TLS/SSL para las comunicaciones de red y algoritmos como AES para el almacenamiento local.
+                                </p>
+                                <p class="lang-en">
+                                    Implement robust encryption for all sensitive data, both in transit and at rest. Use TLS/SSL for network communications and algorithms like AES for local storage.
+                                </p>
+                                <div class="bg-light p-3 rounded mb-3">
+                                    <pre><code class="lang-es">// Ejemplo: Cifrado AES en Android
+Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+SecretKeySpec keySpec = new SecretKeySpec(key, "AES");
+cipher.init(Cipher.ENCRYPT_MODE, keySpec);
+byte[] encryptedData = cipher.doFinal(plainText.getBytes());</code></pre>
+                                    <pre><code class="lang-en">// Example: AES encryption in Android
+Cipher cipher = Cipher.getInstance("AES/GCM/NoPadding");
+SecretKeySpec keySpec = new SecretKeySpec(key, "AES");
+cipher.init(Cipher.ENCRYPT_MODE, keySpec);
+byte[] encryptedData = cipher.doFinal(plainText.getBytes());</code></pre>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Autenticación robusta</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Robust authentication</h4>
+                                <p class="lang-es">
+                                    Implementa autenticación multifactor (MFA), utiliza OAuth 2.0 para autorización y establece políticas de contraseñas seguras. Considera la biometría para una experiencia de usuario más fluida.
+                                </p>
+                                <p class="lang-en">
+                                    Implement multi-factor authentication (MFA), use OAuth 2.0 for authorization, and establish secure password policies. Consider biometrics for a smoother user experience.
+                                </p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Validación de entrada</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Input validation</h4>
+                                <p class="lang-es">
+                                    Valida y sanitiza todas las entradas de usuario para prevenir ataques de inyección. Utiliza listas blancas en lugar de listas negras para un enfoque más seguro.
+                                </p>
+                                <p class="lang-en">
+                                    Validate and sanitize all user inputs to prevent injection attacks. Use whitelists instead of blacklists for a more secure approach.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- Android Security Section -->
+                        <section id="seguridad-android" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">3. Seguridad específica para Android</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">3. Android-specific security</h2>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Protección contra root y jailbreak</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Root and jailbreak protection</h4>
+                                <p class="lang-es">
+                                    Implementa detección de dispositivos rooteados y evita que la aplicación funcione en estos entornos comprometidos.
+                                </p>
+                                <p class="lang-en">
+                                    Implement rooted device detection and prevent the application from functioning in these compromised environments.
+                                </p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Ofuscación de código</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Code obfuscation</h4>
+                                <p class="lang-es">
+                                    Utiliza ProGuard o R8 para ofuscar tu código y dificultar el reverse engineering. Esto protege tu propiedad intelectual y dificulta la identificación de vulnerabilidades.
+                                </p>
+                                <p class="lang-en">
+                                    Use ProGuard or R8 to obfuscate your code and make reverse engineering more difficult. This protects your intellectual property and makes identifying vulnerabilities harder.
+                                </p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Verificación de integridad de la aplicación</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Application integrity verification</h4>
+                                <p class="lang-es">
+                                    Implementa verificaciones de integridad para detectar si la aplicación ha sido modificada o manipulada. Puedes utilizar la firma digital de la aplicación para este propósito.
+                                </p>
+                                <p class="lang-en">
+                                    Implement integrity checks to detect if the application has been modified or tampered with. You can use the application's digital signature for this purpose.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- iOS Security Section -->
+                        <section id="seguridad-ios" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">4. Seguridad específica para iOS</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">4. iOS-specific security</h2>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Keychain Services</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Keychain Services</h4>
+                                <p class="lang-es">
+                                    Utiliza Keychain Services para almacenar de forma segura contraseñas, tokens y otros datos sensibles. La Keychain proporciona cifrado a nivel de sistema operativo.
+                                </p>
+                                <p class="lang-en">
+                                    Use Keychain Services to securely store passwords, tokens, and other sensitive data. The Keychain provides operating system-level encryption.
+                                </p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">App Transport Security (ATS)</h4>
+                                <h4 class="fw-bold mb-3 lang-en">App Transport Security (ATS)</h4>
+                                <p class="lang-es">
+                                    ATS exige conexiones seguras (HTTPS) para todas las comunicaciones de red. Configura correctamente las excepciones si necesitas conectarte a servidores que no cumplen con los requisitos de ATS.
+                                </p>
+                                <p class="lang-en">
+                                    ATS requires secure connections (HTTPS) for all network communications. Properly configure exceptions if you need to connect to servers that don't meet ATS requirements.
+                                </p>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <h4 class="fw-bold mb-3 lang-es">Data Protection API</h4>
+                                <h4 class="fw-bold mb-3 lang-en">Data Protection API</h4>
+                                <p class="lang-es">
+                                    Utiliza las clases de protección de datos para cifrar archivos locales. Puedes especificar diferentes niveles de protección según la sensibilidad de los datos.
+                                </p>
+                                <p class="lang-en">
+                                    Use data protection classes to encrypt local files. You can specify different protection levels based on data sensitivity.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- Security Tools Section -->
+                        <section id="herramientas-seguridad" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">5. Herramientas de seguridad</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">5. Security tools</h2>
+                            
+                            <div class="table-responsive">
+                                <table class="table table-striped">
+                                    <thead>
+                                        <tr>
+                                            <th class="lang-es">Herramienta</th>
+                                            <th class="lang-en">Tool</th>
+                                            <th class="lang-es">Plataforma</th>
+                                            <th class="lang-en">Platform</th>
+                                            <th class="lang-es">Propósito</th>
+                                            <th class="lang-en">Purpose</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>MobSF</td>
+                                            <td>MobSF</td>
+                                            <td class="lang-es">Android, iOS</td>
+                                            <td class="lang-en">Android, iOS</td>
+                                            <td class="lang-es">Análisis de seguridad automatizado</td>
+                                            <td class="lang-en">Automated security analysis</td>
+                                        </tr>
+                                        <tr>
+                                            <td>OWASP ZAP</td>
+                                            <td>OWASP ZAP</td>
+                                            <td class="lang-es">Multiplataforma</td>
+                                            <td class="lang-en">Cross-platform</td>
+                                            <td class="lang-es">Pruebas de penetración</td>
+                                            <td class="lang-en">Penetration testing</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Burp Suite</td>
+                                            <td>Burp Suite</td>
+                                            <td class="lang-es">Multiplataforma</td>
+                                            <td class="lang-en">Cross-platform</td>
+                                            <td class="lang-es">Análisis de seguridad web</td>
+                                            <td class="lang-en">Web security analysis</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Frida</td>
+                                            <td>Frida</td>
+                                            <td class="lang-es">Android, iOS</td>
+                                            <td class="lang-en">Android, iOS</td>
+                                            <td class="lang-es">Instrumentación dinámica</td>
+                                            <td class="lang-en">Dynamic instrumentation</td>
+                                        </tr>
+                                        <tr>
+                                            <td>Drozer</td>
+                                            <td>Drozer</td>
+                                            <td class="lang-es">Android</td>
+                                            <td class="lang-en">Android</td>
+                                            <td class="lang-es">Evaluación de seguridad</td>
+                                            <td class="lang-en">Security assessment</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </section>
+
+                        <!-- Conclusion Section -->
+                        <section id="conclusion" class="mb-5">
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-es">6. Conclusión</h2>
+                            <h2 class="h3 fw-bold mb-4 luxury-heading lang-en">6. Conclusion</h2>
+                            
+                            <p class="lang-es">
+                                La seguridad de las aplicaciones móviles no es un lujo, sino una necesidad en el panorama digital actual. Implementar medidas de seguridad robustas desde las primeras etapas del desarrollo no solo protege a los usuarios y sus datos, sino que también salvaguarda la reputación de tu empresa.
+                            </p>
+                            <p class="lang-en">
+                                Mobile application security is not a luxury but a necessity in today's digital landscape. Implementing robust security measures from the early stages of development not only protects users and their data but also safeguards your company's reputation.
+                            </p>
+                            
+                            <div class="alert alert-warning" role="alert">
+                                <h5 class="alert-heading lang-es"><i class="bi bi-exclamation-triangle me-2"></i>Recuerda</h5>
+                                <h5 class="alert-heading lang-en"><i class="bi bi-exclamation-triangle me-2"></i>Remember</h5>
+                                <p class="mb-0 lang-es">
+                                    La seguridad es un proceso continuo, no un estado final. Realiza auditorías de seguridad periódicas, mantén tus dependencias actualizadas y mantente informado sobre las últimas amenazas y contramedidas.
+                                </p>
+                                <p class="mb-0 lang-en">
+                                    Security is an ongoing process, not a final state. Conduct regular security audits, keep your dependencies updated, and stay informed about the latest threats and countermeasures.
+                                </p>
+                            </div>
+                        </section>
+
+                        <!-- Call to Action -->
+                        <div class="card border-0 shadow-sm luxury-card bg-accent text-white">
+                            <div class="card-body text-center py-5">
+                                <h3 class="card-title mb-3 lang-es">¿Necesitas ayuda con la seguridad de tu aplicación móvil?</h3>
+                                <h3 class="card-title mb-3 lang-en">Need help with your mobile app security?</h3>
+                                <p class="card-text mb-4 lang-es">
+                                    En SalvonixTech ofrecemos servicios de auditoría de seguridad, desarrollo seguro y consultoría especializada para proteger tus aplicaciones móviles.
+                                </p>
+                                <p class="card-text mb-4 lang-en">
+                                    At SalvonixTech we offer security audit services, secure development, and specialized consulting to protect your mobile applications.
+                                </p>
+                                <a href="/contact" class="btn btn-light btn-lg px-4 luxury-btn lang-es">
+                                    Contáctanos <i class="bi bi-arrow-right ms-2"></i>
+                                </a>
+                                <a href="/contact" class="btn btn-light btn-lg px-4 luxury-btn lang-en">
+                                    Contact Us <i class="bi bi-arrow-right ms-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Blog Post Footer -->
+                    <div class="blog-post-footer mt-5 pt-4 border-top">
+                        <div class="row align-items-center">
+                            <div class="col-md-6 mb-3 mb-md-0">
+                                <div class="d-flex align-items-center">
+                                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=60&h=60&q=80&crop=face&cs=tinysrgb" 
+                                         alt="Equipo SalvonixTech" class="rounded-circle me-3" width="60" height="60">
+                                    <div>
+                                        <h5 class="mb-1">Equipo SalvonixTech</h5>
+                                        <p class="text-muted mb-0 lang-es">Expertos en desarrollo web y móvil</p>
+                                        <p class="text-muted mb-0 lang-en">Web and mobile development experts</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-6 text-md-end">
+                                <div class="social-share">
+                                    <span class="me-2 fw-medium lang-es">Compartir:</span>
+                                    <span class="me-2 fw-medium lang-en">Share:</span>
+                                    <a href="#" class="text-dark me-2" aria-label="Share on Facebook"><i class="bi bi-facebook"></i></a>
+                                    <a href="#" class="text-dark me-2" aria-label="Share on Twitter"><i class="bi bi-twitter"></i></a>
+                                    <a href="#" class="text-dark me-2" aria-label="Share on LinkedIn"><i class="bi bi-linkedin"></i></a>
+                                    <a href="#" class="text-dark" aria-label="Share via Email"><i class="bi bi-envelope"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Related Posts -->
+                    <div class="related-posts mt-5">
+                        <h3 class="h4 fw-bold mb-4 lang-es">Artículos relacionados</h3>
+                        <h3 class="h4 fw-bold mb-4 lang-en">Related articles</h3>
+                        
+                        <div class="row g-4">
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="React Native vs Flutter" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Apps Móviles</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title lang-es">React Native vs Flutter: ¿Cuál Elegir?</h5>
+                                        <h5 class="card-title lang-en">React Native vs Flutter: Which to Choose?</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Análisis comparativo de los dos frameworks más populares para desarrollo de aplicaciones móviles multiplataforma.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Comparative analysis of the two most popular frameworks for cross-platform mobile app development.
+                                        </p>
+                                        <a href="blog/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="React Best Practices" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">React</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <h5 class="card-title lang-es">Mejores Prácticas en Desarrollo con React</h5>
+                                        <h5 class="card-title lang-en">Best Practices in React Development</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Complete guide with best practices and patterns for developing scalable React applications.
+                                        </p>
+                                        <a href="blog/mejores-practicas-react" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="blog/react-best-practices" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Table of Contents Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Contenido del artículo</h5>
+                                <h5 class="card-title lang-en mb-3">Article content</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">
+                                        <a href="#amenazas-comunes" class="text-decoration-none d-flex align-items-center luxury-link">
+                                            <i class="bi bi-chevron-right me-2 text-accent"></i>
+                                            <span class="lang-es">Amenazas comunes</span>
+                                            <span class="lang-en">Common threats</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#mejores-practicas" class="text-decoration-none d-flex align-items-center luxury-link">
+                                            <i class="bi bi-chevron-right me-2 text-accent"></i>
+                                            <span class="lang-es">Mejores prácticas</span>
+                                            <span class="lang-en">Best practices</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#seguridad-android" class="text-decoration-none d-flex align-items-center luxury-link">
+                                            <i class="bi bi-chevron-right me-2 text-accent"></i>
+                                            <span class="lang-es">Seguridad Android</span>
+                                            <span class="lang-en">Android security</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#seguridad-ios" class="text-decoration-none d-flex align-items-center luxury-link">
+                                            <i class="bi bi-chevron-right me-2 text-accent"></i>
+                                            <span class="lang-es">Seguridad iOS</span>
+                                            <span class="lang-en">iOS security</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#herramientas-seguridad" class="text-decoration-none d-flex align-items-center luxury-link">
+                                            <i class="bi bi-chevron-right me-2 text-accent"></i>
+                                            <span class="lang-es">Herramientas</span>
+                                            <span class="lang-en">Tools</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Newsletter Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body text-center">
+                                <h5 class="card-title lang-es mb-3">Suscríbete al Blog</h5>
+                                <h5 class="card-title lang-en mb-3">Subscribe to Blog</h5>
+                                <p class="card-text text-muted mb-3 lang-es">
+                                    Recibe los últimos artículos sobre desarrollo web y móvil.
+                                </p>
+                                <p class="card-text text-muted mb-3 lang-en">
+                                    Get the latest articles on web and mobile development.
+                                </p>
+                                <form>
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control" placeholder="Tu correo electrónico" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-dark w-100 luxury-btn lang-es">Suscribirse</button>
+                                    <button type="submit" class="btn btn-dark w-100 luxury-btn lang-en">Subscribe</button>
+                                </form>
+                            </div>
+                        </div>
+                        
+                        <!-- Popular Posts Widget -->
+                        <div class="card border-0 shadow-sm luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Artículos Populares</h5>
+                                <h5 class="card-title lang-en mb-3">Popular Articles</h5>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/tendencias-desarrollo-web-2024" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Tendencias en Desarrollo Web para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Web Development Trends for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 15 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 15, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="blog/react-native-vs-flutter" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">React Native vs Flutter: ¿Cuál Elegir?</h6>
+                                        <h6 class="mb-1 lang-en">React Native vs Flutter: Which to Choose?</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 8 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 8, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post">
+                                    <a href="blog/guia-seo-tecnico-2024" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Guía Completa de SEO Técnico para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Complete Technical SEO Guide for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 1 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 1, 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">¿Listo para proteger tu aplicación móvil?</h2>
+                    <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Ready to secure your mobile app?</h2>
+                    
+                    <p class="lead mb-4 lang-es">
+                        En SalvonixTech ofrecemos servicios de auditoría de seguridad, desarrollo seguro y consultoría especializada para proteger tus aplicaciones móviles contra amenazas y vulnerabilidades.
+                    </p>
+                    <p class="lead mb-4 lang-en">
+                        At SalvonixTech we offer security audit services, secure development, and specialized consulting to protect your mobile applications against threats and vulnerabilities.
+                    </p>
+                    
+                    <div class="d-flex justify-content-center flex-wrap gap-3">
+                        <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-es">
+                            Solicitar Auditoría <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                        <a href="/contact" class="btn btn-dark btn-lg px-4 luxury-btn lang-en">
+                            Request Audit <i class="bi bi-arrow-right ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+     <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 81  </p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 81 </p>
+                                <p class="mb-0 text-light">08904 L'Hospitalet de Llobregat, Barcelona, España</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34631244993" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2024 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2024 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34631244993" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>

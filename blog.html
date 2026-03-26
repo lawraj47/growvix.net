@@ -1,0 +1,887 @@
+<!DOCTYPE html>
+<html lang="es" data-bs-theme="light" itemscope itemtype="https://schema.org/Blog">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- Primary Meta Tags -->
+    <title>Tech Insights & Guides | Salvonixtech Blog</title>
+    <meta name="description" content="Expert insights on web development, mobile tech, SEO, cloud computing, and data automation. Stay ahead with Salvonixtech.">
+    <meta name="keywords" content="blog desarrollo web, blog apps móviles, tutoriales programación, tendencias tecnología, salvonixtech blog">
+    <meta name="author" content="SalvonixTech">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://www.salvonixtech.net/blog">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.salvonixtech.net/blog">
+    <meta property="og:title" content="Blog de Desarrollo Web y Móvil | SalvonixTech Barcelona">
+    <meta property="og:description" content="Blog especializado en desarrollo web, aplicaciones móviles, e-commerce y tendencias tecnológicas. Consejos, tutoriales y mejores prácticas.">
+    <meta property="og:image" content="https://www.salvonixtech.net/assets/images/blog-og-image.jpg">
+    <meta property="og:site_name" content="SalvonixTech">
+    <meta property="og:locale" content="es_ES">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://www.salvonixtech.net/blog">
+    <meta property="twitter:title" content="Blog de Desarrollo Web y Móvil | SalvonixTech Barcelona">
+    <meta property="twitter:description" content="Blog especializado en desarrollo web, aplicaciones móviles, e-commerce y tendencias tecnológicas. Consejos, tutoriales y mejores prácticas.">
+    <meta property="twitter:image" content="https://www.salvonixtech.net/assets/images/blog-twitter-image.jpg">
+    
+    <!-- Additional SEO Meta Tags -->
+    <meta name="geo.region" content="ES-CT">
+    <meta name="geo.placename" content="Barcelona">
+    <meta name="geo.position" content="41.3851;2.1734">
+    <meta name="ICBM" content="41.3851, 2.1734">
+    <meta name="language" content="es-ES">
+    <meta name="rating" content="general">
+    <meta name="revisit-after" content="7 days">
+    <meta name="distribution" content="global">
+    <meta name="copyright" content="Copyright 2025 SalvonixTech">
+    <meta name="company" content="SalvonixTech">
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Blog",
+      "name": "Tech Insights & Guides | Salvonixtech Blog",
+      "description": "Expert insights on web development, mobile tech, SEO, cloud computing, and data automation. Stay ahead with Salvonixtech.",
+      "url": "https://www.salvonixtech.net/blog",
+      "publisher": {
+        "@type": "Organization",
+        "name": "Salvonixtech",
+        "url": "https://www.salvonixtech.net/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.salvonixtech.net/assets/images/logo.png",
+          "width": "400",
+          "height": "400"
+        },
+        "contactPoint": {
+          "@type": "ContactPoint",
+          "telephone": "+34 667 756 999",
+          "contactType": "customer service",
+          "areaServed": "ES",
+          "availableLanguage": ["en", "es", "ca"]
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Carrer Llobregat, 79/81",
+          "addressLocality": "Barcelona",
+          "addressRegion": "Catalonia",
+          "postalCode": "08028",
+          "addressCountry": "ES"
+        }
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.salvonixtech.net/blog"
+      },
+      "blogPost": [
+        {
+          "@type": "BlogPosting",
+          "headline": "Tendencias en Desarrollo Web para 2024",
+          "description": "Descubre las tecnologías y metodologías que dominarán el desarrollo web este año, desde IA hasta frameworks modernos.",
+          "datePublished": "2024-03-15",
+          "dateModified": "2024-03-15",
+          "author": {
+            "@type": "Person",
+            "name": "Equipo SalvonixTech"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "SalvonixTech"
+          },
+          "url": "https://www.salvonixtech.net/tendencias-desarrollo-web-2024",
+          "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "keywords": "desarrollo web, tendencias, 2024, frameworks, javascript"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "React Native vs Flutter: ¿Cuál Elegir?",
+          "description": "Análisis comparativo de los dos frameworks más populares para desarrollo de aplicaciones móviles multiplataforma.",
+          "datePublished": "2024-03-08",
+          "dateModified": "2024-03-08",
+          "author": {
+            "@type": "Person",
+            "name": "Equipo SalvonixTech"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "SalvonixTech"
+          },
+          "url": "https://www.salvonixtech.net/react-native-vs-flutter",
+          "image": "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "keywords": "react native, flutter, desarrollo móvil, apps, comparativa"
+        },
+        {
+          "@type": "BlogPosting",
+          "headline": "Guía Completa de SEO Técnico para 2024",
+          "description": "Mejora el posicionamiento de tu sitio web con estas estrategias de SEO técnico probadas y actualizadas.",
+          "datePublished": "2024-03-01",
+          "dateModified": "2024-03-01",
+          "author": {
+            "@type": "Person",
+            "name": "Equipo SalvonixTech"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "SalvonixTech"
+          },
+          "url": "https://www.salvonixtech.net/guia-seo-tecnico-2024",
+          "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+          "keywords": "SEO técnico, posicionamiento web, optimización, google"
+        }
+      ]
+    }
+    </script>
+    
+    <!-- CSS Resources -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="/assets/css/custom.css">
+
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="/assets/css/custom.css" as="style">
+    <link rel="preload" href="/assets/js/main.js" as="script">
+    
+    <!-- Favicon -->
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+    
+    <!-- Alternate Languages -->
+    <link rel="alternate" hreflang="es" href="/blog" />
+    <link rel="alternate" hreflang="en" href="en/blog" />
+    <link rel="alternate" hreflang="x-default" href="/blog" />
+    
+   <link rel="stylesheet" href="/assets/css/custom.css">
+</head>
+<body itemscope itemtype="https://schema.org/WebPage">
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <div class="logo-spinner">
+                <div class="hexagon"></div>
+                <div class="inner-circle"></div>
+            </div>
+            <h3 class="mt-4 text-primary fw-bold">SalvonixTech</h3>
+            <div class="loading-bar mt-3">
+                <div class="loading-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <header class="sticky-top" itemscope itemtype="https://schema.org/WPHeader">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm py-2">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center fw-bold fs-3" href="/" itemprop="url">
+                    <div class="logo-icon me-2">
+                        <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                </linearGradient>
+                            </defs>
+                            <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGrad)"/>
+                            <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                            <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                        </svg>
+                    </div>
+                    <span class="text-dark luxury-text" itemprop="name">Salvonix<span class="text-accent">Tech</span></span>
+                </a>
+                
+                <button class="navbar-toggler luxury-border" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav mx-auto">
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/" itemprop="url">
+                                <span class="lang-es">Inicio</span>
+                                <span class="lang-en">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link luxury-nav-link dropdown-toggle" href="/services" id="servicesDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                                <span class="lang-es">Servicios</span>
+                                <span class="lang-en">Services</span>
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="servicesDropdown">
+                                <li><a class="dropdown-item" href="/services"><i class="bi bi-grid-3x3-gap me-2"></i><span class="lang-es">Todos los Servicios</span><span class="lang-en">All Services</span></a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="/services/web-development"><i class="bi bi-code-slash me-2"></i><span class="lang-es">Desarrollo Web</span><span class="lang-en">Web Development</span></a></li>
+                                <li><a class="dropdown-item" href="/services/mobile-development"><i class="bi bi-phone me-2"></i><span class="lang-es">Apps Móviles</span><span class="lang-en">Mobile Apps</span></a></li>
+                                <li><a class="dropdown-item" href="/services/seo"><i class="bi bi-graph-up me-2"></i><span class="lang-es">SEO & Marketing</span><span class="lang-en">SEO & Marketing</span></a></li>
+                                <li><a class="dropdown-item" href="/services/data-automation"><i class="bi bi-robot me-2"></i><span class="lang-es">Automatización</span><span class="lang-en">Automation</span></a></li>
+                                <li><a class="dropdown-item" href="/services/cloud"><i class="bi bi-cloud me-2"></i><span class="lang-es">Cloud</span><span class="lang-en">Cloud</span></a></li>
+                                <li><hr class="dropdown-divider"></li>
+                                <li><a class="dropdown-item" href="/services/ecommerce"><i class="bi bi-cart me-2"></i><span class="lang-es">E-commerce</span><span class="lang-en">E-commerce</span></a></li>
+                                <li><a class="dropdown-item" href="/services/wordpress"><i class="bi bi-wordpress me-2"></i><span class="lang-es">WordPress</span><span class="lang-en">WordPress</span></a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/about" itemprop="url">
+                                <span class="lang-es">Nosotros</span>
+                                <span class="lang-en">About</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active luxury-nav-link" href="/blog" itemprop="url">
+                                <span class="lang-es">Blog</span>
+                                <span class="lang-en">Blog</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link luxury-nav-link" href="/contact" itemprop="url">
+                                <span class="lang-es">Contacto</span>
+                                <span class="lang-en">Contact</span>
+                            </a>
+                        </li>
+                    </ul>
+                    
+                    <div class="d-flex align-items-center gap-3">
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="searchToggle" title="Search" aria-label="Search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                        
+                        <button class="btn btn-outline-dark btn-sm luxury-btn" id="themeToggle" title="Toggle Dark/Light Mode" aria-label="Toggle Dark/Light Mode">
+                            <i class="bi bi-sun-fill"></i>
+                        </button>
+                        
+                        <div class="btn-group btn-group-sm luxury-btn-group">
+                            <button class="btn btn-outline-dark active lang-btn" data-lang="es">ES</button>
+                            <button class="btn btn-outline-dark lang-btn" data-lang="en">EN</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Search Overlay -->
+        <div class="search-overlay" id="searchOverlay">
+            <div class="container">
+                <div class="search-container">
+                    <button class="search-close" id="searchClose" aria-label="Close search">
+                        <i class="bi bi-x-lg"></i>
+                    </button>
+                    <div class="search-input-group">
+                        <input type="text" class="search-input" placeholder="Buscar..." id="searchInput" aria-label="Search input">
+                        <button class="search-submit" aria-label="Submit search">
+                            <i class="bi bi-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Blog Hero Section -->
+    <section class="blog-hero-section luxury-bg-primary text-white py-5" itemscope itemtype="https://schema.org/WebPageElement">
+        <div class="container">
+            <div class="row align-items-center min-vh-50 py-5">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold mb-3 lang-es animate__animated animate__fadeInUp" itemprop="headline">Blog de Desarrollo Web y Móvil</h1>
+                    <h1 class="display-4 fw-bold mb-3 lang-en animate__animated animate__fadeInUp" itemprop="headline">Web & Mobile Development Blog</h1>
+                    
+                    <p class="lead mb-4 lang-es animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        Descubre las últimas tendencias, tutoriales y mejores prácticas en <strong>desarrollo web</strong>, 
+                        <strong>aplicaciones móviles</strong>, <strong>e-commerce</strong> y <strong>tecnologías emergentes</strong>.
+                    </p>
+                    <p class="lead mb-4 lang-en animate__animated animate__fadeInUp animate__delay-1s" itemprop="description">
+                        Discover the latest trends, tutorials and best practices in <strong>web development</strong>, 
+                        <strong>mobile applications</strong>, <strong>e-commerce</strong> and <strong>emerging technologies</strong>.
+                    </p>
+                    
+                    <div class="d-flex justify-content-center flex-wrap gap-3 animate__animated animate__fadeInUp animate__delay-2s">
+                        <a href="#featured-posts" class="btn btn-light btn-lg px-4 luxury-btn lang-es" itemprop="url">
+                            Ver Artículos <i class="bi bi-arrow-down ms-2"></i>
+                        </a>
+                        <a href="#featured-posts" class="btn btn-light btn-lg px-4 luxury-btn lang-en" itemprop="url">
+                            View Articles <i class="bi bi-arrow-down ms-2"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Content Section -->
+    <section class="py-5" id="featured-posts">
+        <div class="container">
+            <div class="row">
+                <!-- Main Content -->
+                <div class="col-lg-8">
+                    <!-- Featured Posts -->
+                    <div class="mb-5">
+                        <h2 class="h3 fw-bold mb-4 lang-es luxury-heading">Artículos Destacados</h2>
+                        <h2 class="h3 fw-bold mb-4 lang-en luxury-heading">Featured Articles</h2>
+                        
+                        <div class="row g-4">
+                            <!-- Featured Post 1 -->
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Tendencias Desarrollo Web 2024" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Desarrollo Web</div>
+                                        <div class="featured-badge">Destacado</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 15 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 15, 2024</div>
+                                        <h5 class="card-title lang-es">Tendencias en Desarrollo Web para 2024</h5>
+                                        <h5 class="card-title lang-en">Web Development Trends for 2024</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Descubre las tecnologías y metodologías que dominarán el desarrollo web este año, desde IA hasta frameworks modernos.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Discover the technologies and methodologies that will dominate web development this year, from AI to modern frameworks.
+                                        </p>
+                                        <a href="/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Featured Post 2 -->
+                            <div class="col-md-6">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="React Native vs Flutter" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Apps Móviles</div>
+                                        <div class="featured-badge">Destacado</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 8 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 8, 2024</div>
+                                        <h5 class="card-title lang-es">React Native vs Flutter: ¿Cuál Elegir?</h5>
+                                        <h5 class="card-title lang-en">React Native vs Flutter: Which to Choose?</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Análisis comparativo de los dos frameworks más populares para desarrollo de aplicaciones móviles multiplataforma.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Comparative analysis of the two most popular frameworks for cross-platform mobile app development.
+                                        </p>
+                                        <a href="/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/react-native-vs-flutter" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- All Blog Posts -->
+                    <div>
+                        <h2 class="h3 fw-bold mb-4 lang-es luxury-heading">Todos los Artículos</h2>
+                        <h2 class="h3 fw-bold mb-4 lang-en luxury-heading">All Articles</h2>
+                        
+                        <div class="row g-4">
+                            <!-- Blog Post 1 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Optimización SEO Técnica" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">SEO</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 1 Marzo, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> March 1, 2024</div>
+                                        <h5 class="card-title lang-es">Guía Completa de SEO Técnico para 2024</h5>
+                                        <h5 class="card-title lang-en">Complete Technical SEO Guide for 2024</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Mejora el posicionamiento de tu sitio web con estas estrategias de SEO técnico probadas y actualizadas.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Improve your website's ranking with these proven and updated technical SEO strategies.
+                                        </p>
+                                        <a href="/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/technical-seo-guide-2024" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Blog Post 2 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1627398242454-45a1465c2479?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="WordPress vs Desarrollo Personalizado" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">WordPress</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 22 Febrero, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> February 22, 2024</div>
+                                        <h5 class="card-title lang-es">WordPress vs Desarrollo Personalizado: ¿Cuál Elegir?</h5>
+                                        <h5 class="card-title lang-en">WordPress vs Custom Development: Which to Choose?</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Análisis detallado de cuándo usar WordPress y cuándo optar por desarrollo personalizado para tu proyecto web.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Detailed analysis of when to use WordPress and when to opt for custom development for your web project.
+                                        </p>
+                                        <a href="/wordpress-vs-custom-development" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/wordpress-vs-custom-development" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Blog Post 3 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="E-commerce Performance" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">E-commerce</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 15 Febrero, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> February 15, 2024</div>
+                                        <h5 class="card-title lang-es">Optimización de Rendimiento para E-commerce</h5>
+                                        <h5 class="card-title lang-en">Performance Optimization for E-commerce</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Estrategias avanzadas para mejorar la velocidad y experiencia de usuario en tiendas online.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Advanced strategies to improve speed and user experience in online stores.
+                                        </p>
+                                        <a href="/ecommerce-performance-optimization" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/ecommerce-performance-optimization" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Blog Post 4 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1633356122544-f134324a6cee?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="React Best Practices" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">React</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 8 Febrero, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> February 8, 2024</div>
+                                        <h5 class="card-title lang-es">Mejores Prácticas en Desarrollo con React</h5>
+                                        <h5 class="card-title lang-en">Best Practices in React Development</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Guía completa con las mejores prácticas y patrones para desarrollar aplicaciones React escalables.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Complete guide with best practices and patterns for developing scalable React applications.
+                                        </p>
+                                        <a href="/mejores-practicas-react" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/react-best-practices" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Blog Post 5 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Mobile App Security" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">Seguridad</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 1 Febrero, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> February 1, 2024</div>
+                                        <h5 class="card-title lang-es">Seguridad en Aplicaciones Móviles: Guía Completa</h5>
+                                        <h5 class="card-title lang-en">Mobile App Security: Complete Guide</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Medidas esenciales para proteger tus aplicaciones móviles contra amenazas y vulnerabilidades.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            Essential measures to protect your mobile applications against threats and vulnerabilities.
+                                        </p>
+                                        <a href="/seguridad-apps-moviles" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/mobile-app-security" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <!-- Blog Post 6 -->
+                            <div class="col-md-6 col-lg-4">
+                                <div class="card blog-card h-100 border-0 shadow-sm animate-on-scroll">
+                                    <div class="position-relative">
+                                        <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" 
+                                             class="card-img-top" alt="Progressive Web Apps" style="height: 200px; object-fit: cover;">
+                                        <div class="blog-category">PWA</div>
+                                    </div>
+                                    <div class="card-body">
+                                        <div class="blog-date mb-2 lang-es"><i class="bi bi-calendar me-1"></i> 25 Enero, 2024</div>
+                                        <div class="blog-date mb-2 lang-en"><i class="bi bi-calendar me-1"></i> January 25, 2024</div>
+                                        <h5 class="card-title lang-es">Progressive Web Apps: El Futuro del Desarrollo Web</h5>
+                                        <h5 class="card-title lang-en">Progressive Web Apps: The Future of Web Development</h5>
+                                        <p class="card-text text-muted blog-excerpt lang-es">
+                                            Cómo las PWA están revolucionando la experiencia web y por qué deberías considerarlas para tu próximo proyecto.
+                                        </p>
+                                        <p class="card-text text-muted blog-excerpt lang-en">
+                                            How PWAs are revolutionizing the web experience and why you should consider them for your next project.
+                                        </p>
+                                        <a href="/progressive-web-apps" class="btn btn-link text-accent p-0 lang-es">
+                                            Leer más <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                        <a href="/progressive-web-apps" class="btn btn-link text-accent p-0 lang-en">
+                                            Read more <i class="bi bi-arrow-right ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Pagination -->
+                        <nav aria-label="Blog pagination" class="mt-5">
+                            <ul class="pagination justify-content-center">
+                                <li class="page-item disabled">
+                                    <a class="page-link luxury-pagination" href="#" tabindex="-1" aria-disabled="true">
+                                        <i class="bi bi-chevron-left"></i>
+                                    </a>
+                                </li>
+                                <li class="page-item active"><a class="page-link luxury-pagination" href="#">1</a></li>
+                                <li class="page-item"><a class="page-link luxury-pagination" href="#">2</a></li>
+                                <li class="page-item"><a class="page-link luxury-pagination" href="#">3</a></li>
+                                <li class="page-item">
+                                    <a class="page-link luxury-pagination" href="#">
+                                        <i class="bi bi-chevron-right"></i>
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+                
+                <!-- Sidebar -->
+                <div class="col-lg-4">
+                    <div class="sticky-top" style="top: 100px;">
+                        <!-- Search Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Buscar en el Blog</h5>
+                                <h5 class="card-title lang-en mb-3">Search Blog</h5>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Buscar..." aria-label="Search">
+                                    <button class="btn btn-dark" type="button">
+                                        <i class="bi bi-search"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Categories Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Categorías</h5>
+                                <h5 class="card-title lang-en mb-3">Categories</h5>
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">Desarrollo Web</span>
+                                            <span class="lang-en">Web Development</span>
+                                            <span class="badge bg-accent rounded-pill">12</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">Apps Móviles</span>
+                                            <span class="lang-en">Mobile Apps</span>
+                                            <span class="badge bg-accent rounded-pill">8</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">E-commerce</span>
+                                            <span class="lang-en">E-commerce</span>
+                                            <span class="badge bg-accent rounded-pill">6</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">WordPress</span>
+                                            <span class="lang-en">WordPress</span>
+                                            <span class="badge bg-accent rounded-pill">5</span>
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">SEO</span>
+                                            <span class="lang-en">SEO</span>
+                                            <span class="badge bg-accent rounded-pill">4</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#" class="text-decoration-none d-flex justify-content-between align-items-center luxury-link">
+                                            <span class="lang-es">Seguridad</span>
+                                            <span class="lang-en">Security</span>
+                                            <span class="badge bg-accent rounded-pill">3</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <!-- Popular Posts Widget -->
+                        <div class="card border-0 shadow-sm mb-4 luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Artículos Populares</h5>
+                                <h5 class="card-title lang-en mb-3">Popular Articles</h5>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="#" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Tendencias en Desarrollo Web para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Web Development Trends for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 15 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 15, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post mb-3 pb-3 border-bottom">
+                                    <a href="#" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">React Native vs Flutter: ¿Cuál Elegir?</h6>
+                                        <h6 class="mb-1 lang-en">React Native vs Flutter: Which to Choose?</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 8 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 8, 2024</small>
+                                </div>
+                                
+                                <div class="popular-post">
+                                    <a href="#" class="text-decoration-none">
+                                        <h6 class="mb-1 lang-es">Guía Completa de SEO Técnico para 2024</h6>
+                                        <h6 class="mb-1 lang-en">Complete Technical SEO Guide for 2024</h6>
+                                    </a>
+                                    <small class="text-muted lang-es"><i class="bi bi-calendar me-1"></i> 1 Mar, 2024</small>
+                                    <small class="text-muted lang-en"><i class="bi bi-calendar me-1"></i> Mar 1, 2024</small>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Tags Widget -->
+                        <div class="card border-0 shadow-sm luxury-card">
+                            <div class="card-body">
+                                <h5 class="card-title lang-es mb-3">Etiquetas</h5>
+                                <h5 class="card-title lang-en mb-3">Tags</h5>
+                                <div class="d-flex flex-wrap gap-2">
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">JavaScript</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">React</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">Vue.js</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">Node.js</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">PHP</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">Laravel</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">WordPress</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">SEO</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">E-commerce</a>
+                                    <a href="#" class="btn btn-sm btn-outline-dark luxury-btn">Mobile</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-5 luxury-bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="display-5 fw-bold mb-3 lang-es luxury-heading text-center">Suscríbete a Nuestro Blog</h2>
+                    <h2 class="display-5 fw-bold mb-3 lang-en luxury-heading text-center">Subscribe to Our Blog</h2>
+                    
+                    <p class="lead mb-4 lang-es">
+                        Recibe las últimas noticias, tutoriales y tendencias en desarrollo web y móvil directamente en tu correo.
+                    </p>
+                    <p class="lead mb-4 lang-en">
+                        Get the latest news, tutorials and trends in web and mobile development directly in your email.
+                    </p>
+                    
+                    <div class="row justify-content-center">
+                        <div class="col-md-8">
+                            <form class="d-flex gap-2">
+                                <input type="email" class="form-control form-control-lg" placeholder="Tu correo electrónico" required>
+                                <button type="submit" class="btn btn-dark btn-lg px-4 luxury-btn lang-es">Suscribirse</button>
+                                <button type="submit" class="btn btn-dark btn-lg px-4 luxury-btn lang-en">Subscribe</button>
+                            </form>
+                            <small class="text-muted mt-2 d-block lang-es">
+                                Nos tomamos en serio tu privacidad. Puedes darte de baja en cualquier momento.
+                            </small>
+                            <small class="text-muted mt-2 d-block lang-en">
+                                We take your privacy seriously. You can unsubscribe at any time.
+                            </small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+   <footer class="bg-dark text-white py-5" itemscope itemtype="https://schema.org/WPFooter">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4">
+                    <div class="footer-brand mb-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="logo-icon me-2">
+                                <svg width="40" height="40" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                    <defs>
+                                        <linearGradient id="logoGradFooter" x1="0%" y1="0%" x2="100%" y2="100%">
+                                            <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+                                            <stop offset="50%" style="stop-color:#1e293b;stop-opacity:1" />
+                                            <stop offset="100%" style="stop-color:#c2410c;stop-opacity:1" />
+                                        </linearGradient>
+                                    </defs>
+                                    <polygon points="50,15 80,35 80,65 50,85 20,65 20,35" fill="url(#logoGradFooter)"/>
+                                    <circle cx="50" cy="50" r="20" fill="rgba(255,255,255,0.3)"/>
+                                    <circle cx="50" cy="50" r="15" fill="none" stroke="white" stroke-width="2" opacity="0.8"/>
+                                    <circle cx="50" cy="50" r="8" fill="white" opacity="0.9"/>
+                                </svg>
+                            </div>
+                            <span class="fs-3 fw-bold text-white">Salvonix<span class="text-accent">Tech</span></span>
+                        </div>
+                        <p class="text-light mb-3 lang-es" itemprop="description">
+                            Empresa de desarrollo web y móvil innovadora con sede en <strong>Barcelona</strong>, especializada en <strong>Desarrollo Web</strong>, <strong>Apps Móviles</strong>, <strong>E-commerce</strong> y <strong>Soluciones Digitales</strong>.
+                        </p>
+                        <p class="text-light mb-3 lang-en" itemprop="description">
+                            Innovative web and mobile development company based in <strong>Barcelona</strong>, specializing in <strong>Web Development</strong>, <strong>Mobile Apps</strong>, <strong>E-commerce</strong> and <strong>Digital Solutions</strong>.
+                        </p>
+                        <div class="social-links">
+                            <a href="#" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="Twitter"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="text-light me-3" aria-label="GitHub"><i class="bi bi-github"></i></a>
+                            <a href="#" class="text-light" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Enlaces Rápidos</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/" class="text-light text-decoration-none lang-es">Inicio</a><a href="/" class="text-light text-decoration-none lang-en">Home</a></li>
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/blog" class="text-light text-decoration-none lang-es">Blog</a><a href="/blog" class="text-light text-decoration-none lang-en">Blog</a></li>
+                        <li class="mb-2"><a href="/contact" class="text-light text-decoration-none lang-es">Contacto</a><a href="/contact" class="text-light text-decoration-none lang-en">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="fw-bold mb-3 lang-es">Servicios</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Services</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/services/web-development" class="text-light text-decoration-none lang-es">Desarrollo Web</a><a href="/services/web-development" class="text-light text-decoration-none lang-en">Web Development</a></li>
+                        <li class="mb-2"><a href="/services/mobile-development" class="text-light text-decoration-none lang-es">Apps Móviles</a><a href="/services/mobile-development" class="text-light text-decoration-none lang-en">Mobile Apps</a></li>
+                        <li class="mb-2"><a href="/services/ecommerce" class="text-light text-decoration-none lang-es">E-commerce</a><a href="/services/ecommerce" class="text-light text-decoration-none lang-en">E-commerce</a></li>
+                        <li class="mb-2"><a href="/services/wordpress" class="text-light text-decoration-none lang-es">WordPress</a><a href="/services/wordpress" class="text-light text-decoration-none lang-en">WordPress</a></li>
+                        <li class="mb-2"><a href="/services/seo" class="text-light text-decoration-none lang-es">SEO</a><a href="/services/seo" class="text-light text-decoration-none lang-en">SEO</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-3">
+                    <h5 class="fw-bold mb-3 lang-es">Contacto en Barcelona</h5>
+                    <h5 class="fw-bold mb-3 lang-en">Contact in Barcelona</h5>
+                    <div class="contact-info">
+                        <div class="d-flex align-items-start mb-3">
+                            <i class="bi bi-geo-alt text-accent me-3 mt-1"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Carrer Llobregat, 79/81</p>
+                                <p class="mb-0 text-light lang-en">Carrer Llobregat, 79/81</p>
+                                <p class="mb-0 text-light">08028 Barcelona, Spain</p>
+                            </div>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-telephone text-accent me-3"></i>
+                            <a href="tel:+34667756999" class="text-light text-decoration-none">+34 667 756 999</a>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-envelope text-accent me-3"></i>
+                            <a href="mailto:info@salvonixtech.net" class="text-light text-decoration-none">info@salvonixtech.net</a>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-clock text-accent me-3"></i>
+                            <div>
+                                <p class="mb-0 text-light lang-es">Lun - Vie: 9:00 - 18:00</p>
+                                <p class="mb-0 text-light lang-en">Mon - Fri: 9:00 - 18:00</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4 border-secondary">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-light lang-es">&copy; 2025 SalvonixTech. Todos los derechos reservados.</p>
+                    <p class="mb-0 text-light lang-en">&copy; 2025 SalvonixTech. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <div class="footer-links">
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-es">Política de Privacidad</a>
+                        <a href="/legal/privacy" class="text-light text-decoration-none me-3 lang-en">Privacy Policy</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-es">Términos de Servicio</a>
+                        <a href="/legal/terms" class="text-light text-decoration-none lang-en">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Floating Action Buttons -->
+    <div class="floating-actions">
+        <a href="https://wa.me/34667756999" class="floating-btn whatsapp-btn" aria-label="Contactar por WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+        <button class="floating-btn scroll-top-btn" id="scrollTopBtn" aria-label="Volver arriba">
+            <i class="bi bi-arrow-up"></i>
+        </button>
+    </div>
+
+    <!-- JavaScript Resources -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    
+    <script src="/assets/js/main.js"></script>
+</body>
+</html>
